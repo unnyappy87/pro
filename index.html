@@ -15,7 +15,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/fonts-archive/Paperlogy/Paperlogy.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
-    <link rel="stylesheet" href="./assets/css/styles.css?v=nav-spacing-20261018">
+    <link rel="stylesheet" href="./assets/css/styles.css?v=portfolio-slides-20261223">
   </head>
   <body>
     <a class="skip-link" href="#home">본문으로 이동</a>
@@ -137,7 +137,7 @@
               <p><strong>졸업/재학/수료 상태</strong> : 중퇴</p>
               <br>
               <p><strong>교육사항 <span class="font-poppins">1</span></strong></p>
-              <p><strong>교육기관명</strong> : <span class="font-poppins">MBC</span>아카데미 컴퓨터교육센터</p>
+              <p><strong>교육기관명</strong> : <span class="font-poppins">MBC</span>아카데미컴퓨터교육센터</p>
               <p><strong>과정명</strong> : 챗<span class="font-poppins">GPT</span> 생성형 <span class="font-poppins">AI</span>를 활용한 반응형 웹콘텐츠</p>
               <p><strong>교육 기간</strong> : <span class="font-poppins">2026.04 ~ 2026.10</span></p>
               <p><strong>내용</strong> : 생성형 <span class="font-poppins">AI</span>, 코딩, 디자인 학습, 영상편집</p>
@@ -328,8 +328,21 @@
                 <li class="project-panel__feature"><span>설명</span><strong>웹디자인·퍼블리싱·모션을 한눈에 보여주는 자기소개 카드뉴스 4장. 노란 파스텔과 별 장식으로 작업계정 톤을 잡았습니다.</strong></li>
               </ul>
             </div>
-            <figure class="project-panel__image">
-              <img src="./assets/images/side-cardnews-cover.jpg" alt="자기소개 카드뉴스 표지" loading="lazy" decoding="async">
+            <figure class="project-panel__image project-slideshow" data-slideshow data-static-action aria-label="자기소개 카드뉴스 슬라이드">
+              <div class="project-slideshow__viewport">
+                <div class="project-slideshow__track">
+                  <div class="project-slideshow__slide"><img src="./side%20works/card/템플릿%20표지.png" alt="자기소개 카드뉴스 1장 표지" loading="lazy" decoding="async"></div>
+                  <div class="project-slideshow__slide"><img src="./side%20works/card/템플릿%20속지%2001.png" alt="자기소개 카드뉴스 2장 소개와 경험" loading="lazy" decoding="async"></div>
+                  <div class="project-slideshow__slide"><img src="./side%20works/card/템플릿%20속지%2002.png" alt="자기소개 카드뉴스 3장 사용 도구와 역량" loading="lazy" decoding="async"></div>
+                  <div class="project-slideshow__slide"><img src="./side%20works/card/템플릿%20마무리.png" alt="자기소개 카드뉴스 4장 마무리" loading="lazy" decoding="async"></div>
+                </div>
+              </div>
+              <button class="project-slideshow__button project-slideshow__button--prev" type="button" data-slide-prev aria-label="이전 카드뉴스 보기">‹</button>
+              <button class="project-slideshow__button project-slideshow__button--next" type="button" data-slide-next aria-label="다음 카드뉴스 보기">›</button>
+              <figcaption class="project-slideshow__footer">
+                <span class="project-slideshow__counter" aria-live="polite"><strong data-slide-current>1</strong> / <span data-slide-total>4</span></span>
+                <span class="project-slideshow__dots" data-slide-dots aria-label="카드뉴스 페이지 선택"></span>
+              </figcaption>
             </figure>
           </article>
 
@@ -369,11 +382,26 @@
               <ul class="spec-list project-panel__specs">
                 <li><span>종류</span><strong>상세페이지 디자인</strong></li>
                 <li><span>사용 툴</span><strong>Figma, codex, muse</strong></li>
-                <li class="project-panel__feature"><span>설명</span><strong>겨울 프로모션을 주제로 한 핸드크림 상세페이지 5개 섹션. 히어로 섹션은 배너로도 파생할 수 있게 구성한 콘셉트 작업입니다.</strong></li>
+                <li class="project-panel__feature"><span>설명</span><strong>겨울 프로모션을 주제로 한 핸드크림 상세페이지 6개 섹션. 히어로 섹션은 배너로도 파생할 수 있게 구성한 콘셉트 작업입니다.</strong></li>
               </ul>
             </div>
-            <figure class="project-panel__image">
-              <img src="./assets/images/side-handcream-detail.jpg" alt="별조각 핸드크림 미니 상세페이지 히어로 이미지" loading="lazy" decoding="async">
+            <figure class="project-panel__image project-slideshow" data-slideshow data-static-action aria-label="별조각 핸드크림 상세페이지 슬라이드">
+              <div class="project-slideshow__viewport">
+                <div class="project-slideshow__track">
+                  <div class="project-slideshow__slide"><img src="./side%20works/상세/상세(핸드크림)/01%20히어로.png" alt="별조각 핸드크림 상세페이지 1장 히어로" loading="lazy" decoding="async"></div>
+                  <div class="project-slideshow__slide"><img src="./side%20works/상세/상세(핸드크림)/02%20고민.png" alt="별조각 핸드크림 상세페이지 2장 피부 고민" loading="lazy" decoding="async"></div>
+                  <div class="project-slideshow__slide"><img src="./side%20works/상세/상세(핸드크림)/03%20포인트.png" alt="별조각 핸드크림 상세페이지 3장 제품 포인트" loading="lazy" decoding="async"></div>
+                  <div class="project-slideshow__slide"><img src="./side%20works/상세/상세(핸드크림)/04%20사용장면.png" alt="별조각 핸드크림 상세페이지 4장 사용 장면" loading="lazy" decoding="async"></div>
+                  <div class="project-slideshow__slide"><img src="./side%20works/상세/상세(핸드크림)/05%20구성안내.png" alt="별조각 핸드크림 상세페이지 5장 구성 안내" loading="lazy" decoding="async"></div>
+                  <div class="project-slideshow__slide"><img src="./side%20works/상세/상세(핸드크림)/06%20배너1.png" alt="별조각 핸드크림 상세페이지 6장 프로모션 배너" loading="lazy" decoding="async"></div>
+                </div>
+              </div>
+              <button class="project-slideshow__button project-slideshow__button--prev" type="button" data-slide-prev aria-label="이전 상세페이지 보기">‹</button>
+              <button class="project-slideshow__button project-slideshow__button--next" type="button" data-slide-next aria-label="다음 상세페이지 보기">›</button>
+              <figcaption class="project-slideshow__footer">
+                <span class="project-slideshow__counter" aria-live="polite"><strong data-slide-current>1</strong> / <span data-slide-total>6</span></span>
+                <span class="project-slideshow__dots" data-slide-dots aria-label="상세페이지 페이지 선택"></span>
+              </figcaption>
             </figure>
           </article>
         </div>
@@ -385,36 +413,21 @@
           <p class="skills-section__description">디자인, 웹 퍼블리싱, 영상 제작에 필요한 다양한 툴과 기술을 활용할 수 있습니다.</p>
           <div class="skills-grid" data-node-id="6985:2572">
             <article class="skill-card">
-              <dotlottie-wc
-                class="skill-card__lottie"
-                src="./lottie/Monitor%20creative%203d.lottie"
-                autoplay
-                loop
-              ></dotlottie-wc>
+              <img class="skill-card__lottie" src="./assets/images/skill-design.png" alt="디자인 작업 아이콘" loading="lazy" decoding="async">
               <span class="badge skill-card__badge">Design</span>
               <h3>Design</h3>
               <p>화면의 구조와 시각적인 요소를 설계합니다.</p>
               <span class="skill-card__tools">Figma · Photoshop · Illustrator</span>
             </article>
             <article class="skill-card">
-              <dotlottie-wc
-                class="skill-card__lottie"
-                src="./lottie/coding%20pro.lottie"
-                autoplay
-                loop
-              ></dotlottie-wc>
+              <img class="skill-card__lottie" src="./assets/images/skill-web-publishing.png" alt="웹 퍼블리싱 아이콘" loading="lazy" decoding="async">
               <span class="badge skill-card__badge">Web</span>
               <h3>Web Publishing</h3>
               <p>디자인을 반응형 웹 화면으로 구현합니다.</p>
               <span class="skill-card__tools skill-card__tools--small">HTML · CSS · JavaScript · React · Tailwind CSS</span>
             </article>
             <article class="skill-card">
-              <dotlottie-wc
-                class="skill-card__lottie"
-                src="./lottie/video%20clip%20editing%20timeline%20window%20in%20the%20program.lottie"
-                autoplay
-                loop
-              ></dotlottie-wc>
+              <img class="skill-card__lottie" src="./assets/images/skill-motion-video.png" alt="모션 및 영상 편집 아이콘" loading="lazy" decoding="async">
               <span class="badge skill-card__badge">Motion</span>
               <h3>Motion &amp; Video</h3>
               <p>장면의 흐름과 리듬을 고려해 영상을 편집합니다.</p>
@@ -433,49 +446,43 @@
         <span class="wave-divider__arc wave-divider__arc--right"></span>
       </div>
 
-      <section class="pictures-section" aria-labelledby="pictures-title" data-node-id="7645:17">
-        <h2 id="pictures-title">Pictures</h2>
-        <p>그림으로 남긴 순간 · Hand-drawn moments</p>
-        <div class="pictures-section__viewport">
-          <div class="pictures-section__grid">
-            <figure>
-              <img src="./image/IMG_0824%201.jpg" alt="아크릴화 호수속의달" loading="lazy" decoding="async">
-              <figcaption>종류: 아크릴화<br>제목: 호수속의달<br>크기: 30*40cm<br>년도: 2026</figcaption>
-            </figure>
-            <figure>
-              <img src="./image/IMG_0917%201.jpg" alt="유화 노랑장미" loading="lazy" decoding="async">
-              <figcaption>종류: 유화<br>제목: 노랑장미<br>크기: 45*60cm<br>년도: 2025</figcaption>
-            </figure>
-            <figure>
-              <img src="./image/KakaoTalk_20260905_231129562_01%201.jpg" alt="유화 풍경화" loading="lazy" decoding="async">
-              <figcaption>종류: 유화<br>제목: 풍경화<br>크기: 45*60cm<br>년도: 2026</figcaption>
-            </figure>
-            <figure>
-              <img src="./image/KakaoTalk_20260905_231129562_03%201.jpg" alt="입시미술 작품" loading="lazy" decoding="async">
-              <figcaption>종류: 입시미술<br>크기: 39.4cm * 54.5cm<br>년도: 2005</figcaption>
-            </figure>
-            <figure>
-              <img src="./image/KakaoTalk_20260905_231129562_04%201.jpg" alt="입시미술 작품" loading="lazy" decoding="async">
-              <figcaption>종류: 입시미술<br>크기: 39.4cm * 54.5cm<br>년도: 2005</figcaption>
-            </figure>
-          </div>
-        </div>
-      </section>
-
       <section class="gallery-section" id="gallery" data-nav-section="gallery" aria-labelledby="gallery-title" data-node-id="7217:86">
         <img class="gallery-section__pattern" src="./assets/images/gallery-pattern.svg" alt="" aria-hidden="true">
-        <h2 id="gallery-title">LIFE LOG</h2>
-        <p>여행부터 취미까지, 일상 속 다양한 순간을 기록합니다.</p>
-        <div class="gallery-section__viewport">
-          <div class="gallery-section__grid">
-            <figure>
-              <img src="./image/IMG_0725.JPG" alt="친구와 함께" loading="lazy" decoding="async">
-              <figcaption>제목: 친구와 함께<br>년도: 2026</figcaption>
-            </figure>
-            <figure>
-              <img src="./image/IMG_0999%201.jpg" alt="에그타르트" loading="lazy" decoding="async">
-              <figcaption>제목: 에그타르트<br>년도: 2025</figcaption>
-            </figure>
+        <h2 id="gallery-title">Gallery</h2>
+        <p>그림과 일상으로 남긴 기록입니다.</p>
+
+        <div class="gallery-section__group" aria-labelledby="drawings-title">
+          <h3 class="gallery-section__group-title" id="drawings-title">Drawings</h3>
+          <div class="gallery-section__viewport">
+            <div class="gallery-section__grid gallery-section__grid--drawings">
+              <figure>
+                <img src="./image/IMG_0824%201.jpg" alt="호수 속의 달 아크릴화" loading="lazy" decoding="async">
+                <figcaption>호수 속의 달 / 아크릴화</figcaption>
+              </figure>
+              <figure>
+                <img src="./image/IMG_0917%201.jpg" alt="노랑장미 유화" loading="lazy" decoding="async">
+                <figcaption>노랑장미 / 유화</figcaption>
+              </figure>
+              <figure>
+                <img src="./image/KakaoTalk_20260905_231129562_01%201.jpg" alt="풍경화 유화" loading="lazy" decoding="async">
+                <figcaption>풍경화 / 유화</figcaption>
+              </figure>
+              <figure>
+                <img src="./image/KakaoTalk_20260905_231129562_03%201.jpg" alt="입시미술 작품 2018" loading="lazy" decoding="async">
+                <figcaption>입시미술 작품 / 2018</figcaption>
+              </figure>
+              <figure>
+                <img src="./image/KakaoTalk_20260905_231129562_04%201.jpg" alt="입시미술 작품 2018" loading="lazy" decoding="async">
+                <figcaption>입시미술 작품 / 2018</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-section__group" aria-labelledby="life-log-title">
+          <h3 class="gallery-section__group-title" id="life-log-title">Life Log</h3>
+          <div class="gallery-section__viewport">
+            <div class="gallery-section__grid">
             <figure>
               <img src="./image/IMG_1001.JPG" alt="일본여행 해리포터 스튜디오" loading="lazy" decoding="async">
               <figcaption>제목: 일본여행 - 해리포터 스튜디오<br>년도: 2024</figcaption>
@@ -485,49 +492,22 @@
               <figcaption>제목: 지브리스튜디오<br>년도: 2024</figcaption>
             </figure>
             <figure>
-              <img src="./image/IMG_1004.JPG" alt="친구와 함께" loading="lazy" decoding="async">
-              <figcaption>제목: 친구와 함께<br>년도: 2024</figcaption>
-            </figure>
-            <figure>
-              <img src="./image/IMG_1005.JPG" alt="강화도" loading="lazy" decoding="async">
-              <figcaption>제목: 강화도<br>년도: 2023</figcaption>
-            </figure>
-            <figure>
-              <img src="./image/IMG_1006.JPG" alt="친구와 함께 미용실에서" loading="lazy" decoding="async">
-              <figcaption>제목: 친구와 함께 미용실에서<br>년도: 2023</figcaption>
-            </figure>
-            <figure>
-              <img src="./image/IMG_1010.JPG" alt="뮤지컬관람" loading="lazy" decoding="async">
-              <figcaption>제목: 뮤지컬관람<br>년도: 2022</figcaption>
+              <img src="./image/IMG_1005.JPG" alt="강화도 거꾸로 된 집" loading="lazy" decoding="async">
+              <figcaption>제목: 강화도 거꾸로 된 집<br>년도: 2023</figcaption>
             </figure>
             <figure>
               <img src="./image/IMG_1009.JPG" alt="국제교류회 벚꽃구경" loading="lazy" decoding="async">
               <figcaption>제목: 국제교류회 벚꽃구경<br>년도: 2011</figcaption>
             </figure>
             <figure>
-              <img src="./image/KakaoTalk_20260905_231129562_07.jpg" alt="뮤지컬관람" loading="lazy" decoding="async">
-              <figcaption>제목: 뮤지컬관람<br>년도: 2025</figcaption>
-            </figure>
-            <figure>
               <img src="./image/KakaoTalk_20260905_231129562%201.jpg" alt="케이크 만들기" loading="lazy" decoding="async">
               <figcaption>제목: 케이크 만들기<br>년도: 2026</figcaption>
-            </figure>
-            <figure>
-              <img src="./image/KakaoTalk_20260905_231129562_06.jpg" alt="뮤지컬관람" loading="lazy" decoding="async">
-              <figcaption>제목: 뮤지컬관람<br>년도: 2025</figcaption>
-            </figure>
-            <figure>
-              <img src="./image/IMG_1007.JPG" alt="뮤지컬관람" loading="lazy" decoding="async">
-              <figcaption>제목: 뮤지컬관람<br>년도: 2025</figcaption>
             </figure>
             <figure>
               <img src="./image/KakaoTalk_20260905_231129562_08.jpg" alt="라이브 공연관람" loading="lazy" decoding="async">
               <figcaption>제목: 라이브 공연관람<br>년도: 2025</figcaption>
             </figure>
-            <figure>
-              <img src="./image/KakaoTalk_20260905_231129562_09.jpg" alt="라이브 공연관람" loading="lazy" decoding="async">
-              <figcaption>제목: 라이브 공연관람<br>년도: 2024</figcaption>
-            </figure>
+            </div>
           </div>
         </div>
       </section>
@@ -584,7 +564,6 @@
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/Flip.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
     <script src="https://www.google.com/recaptcha/api.js" async defer></script>
-    <script type="module" src="https://cdn.jsdelivr.net/npm/@lottiefiles/dotlottie-wc@latest/dist/dotlottie-wc.js"></script>
-    <script src="./assets/js/main.js?v=nova-gallery-20261018"></script>
+    <script src="./assets/js/main.js?v=portfolio-slides-20261223"></script>
   </body>
 </html>

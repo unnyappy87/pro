@@ -132,15 +132,16 @@ const translations = {
       ".about-section .section-heading__description": '<span class="font-poppins">UX</span>/<span class="font-poppins">UI</span> 디자인과 영상 제작을 거쳐, 지금은 그 감각을 코드로 옮기는 웹퍼블리셔 이수지입니다.',
       ".about-section .profile-card:nth-of-type(1) .profile-card__title": "인적사항",
       ".about-section .profile-card:nth-of-type(1) .profile-card__body p:nth-child(1)": "<strong>이름</strong> : 이수지",
-      ".about-section .profile-card:nth-of-type(1) .profile-card__body p:nth-child(2)": '<strong>나이</strong> : <span class="font-poppins">1987.08.13</span>',
+      ".about-section .profile-card:nth-of-type(1) .profile-card__body p:nth-child(2)": '<strong>생년월일</strong> : <span class="font-poppins">1987.08.13</span>',
       ".about-section .profile-card:nth-of-type(1) .profile-card__body p:nth-child(3)": "<strong>연락처</strong>",
       ".about-section .profile-card:nth-of-type(1) .profile-card__body p:nth-child(4)": '<strong>휴대폰</strong> : <span class="font-poppins">010.3531.7769</span>',
       ".about-section .profile-card:nth-of-type(1) .profile-card__body p:nth-child(5)": '<strong>이메일</strong> : <span class="font-poppins">unnyappy87@gmail.com</span>',
       ".about-section .profile-card:nth-of-type(1) .profile-card__body p:nth-child(6)": "<strong>거주지</strong> : 서울시 중랑구",
       ".about-section .profile-card:nth-of-type(1) .profile-card__body p:nth-child(7)": "<strong>희망직무</strong> : 웹디자인, 웹퍼블리셔",
       ".about-section .profile-card:nth-of-type(1) .profile-card__body p:nth-child(8)": '<strong>포트폴리오</strong> : <a class="profile-card__link" href="https://github.com/unnyappy87/pro" target="_blank" rel="noopener noreferrer">https://github.com/unnyappy87/pro</a>',
+      ".about-section .profile-card:nth-of-type(1) .profile-card__body p:nth-child(9)": '<strong>Instagram</strong> : <a class="profile-card__link" href="https://www.instagram.com/nyama813/" target="_blank" rel="noopener noreferrer">@nyama813</a>',
       ".about-section .profile-card:nth-of-type(2) .profile-card__title": "학력 및 교육사항",
-      ".about-section .profile-card:nth-of-type(2) .profile-card__body": '<p><strong>학교명</strong> : 극동대학교</p><p><strong>전공</strong> : 만화애니메이션과</p><p><strong>재학 기간</strong> : <span class="font-poppins">2</span>년</p><p><strong>졸업/재학/수료 상태</strong> : 중퇴</p><br><p><strong>교육사항 <span class="font-poppins">1</span></strong></p><p><strong>교육기관명</strong> : 그린컴퓨터아트학원</p><p><strong>과정명 : (<span class="font-poppins">NCS</span>)</strong> 경리실무(전산세무, 전산회계, 경리실무) 취업과정</p><p><strong>교육 기간</strong> : <span class="font-poppins">2016. 12 ~ 2017. 02</span></p><p><strong>내용</strong> : 케어링 및 더존실무 / 전산회계 <span class="font-poppins">1</span>급, 전산세무 <span class="font-poppins">2</span>급 자격취득과정</p><br><p><strong>교육사항 <span class="font-poppins">2</span></strong></p><p><strong>교육기관명</strong> : 하이미디어인재개발원</p><p><strong>과정명</strong> : <span class="font-poppins">UI</span>/<span class="font-poppins">UX</span> 반응형 웹디자인 &amp; 웹퍼블리싱 <span class="font-poppins">B</span></p><p><strong>교육 기간</strong> : <span class="font-poppins">2020. 06 ~ 2021. 01</span></p><p><strong>내용</strong> : 포토샵, 일러스트, 코딩</p><br><p><strong>교육사항 <span class="font-poppins">3</span></strong></p><p><strong>교육기관명</strong> : 서울시남부기술교육원</p><p><strong>과정명</strong> : 디지털콘텐츠디자인</p><p><strong>교육 기간</strong> : <span class="font-poppins">2023. 02 ~ 2023. 08</span></p><p><strong>내용</strong> : 디지털콘텐츠디자인(포토샵, 일러스트, 인디자인)</p>',
+      ".about-section .profile-card:nth-of-type(2) .profile-card__body": '<p><strong>학교명</strong> : 극동대학교</p><p><strong>전공</strong> : 만화애니메이션과</p><p><strong>재학 기간</strong> : <span class="font-poppins">2</span>년</p><p><strong>졸업/재학/수료 상태</strong> : 중퇴</p><br><p><strong>교육사항 <span class="font-poppins">1</span></strong></p><p><strong>교육기관명</strong> : <span class="font-poppins">MBC</span>아카데미컴퓨터교육센터</p><p><strong>과정명</strong> : 챗<span class="font-poppins">GPT</span> 생성형 <span class="font-poppins">AI</span>를 활용한 반응형 웹콘텐츠</p><p><strong>교육 기간</strong> : <span class="font-poppins">2026. 04 ~ 2026. 10</span></p><p><strong>내용</strong> : 생성형 <span class="font-poppins">AI</span>, 코딩, 디자인 학습, 영상편집</p><br><p><strong>교육사항 <span class="font-poppins">2</span></strong></p><p><strong>교육기관명</strong> : 서울시남부기술교육원</p><p><strong>과정명</strong> : 디지털콘텐츠디자인</p><p><strong>교육 기간</strong> : <span class="font-poppins">2023. 02 ~ 2023. 08</span></p><p><strong>내용</strong> : 디지털콘텐츠디자인(포토샵, 일러스트, 인디자인)</p><br><p><strong>교육사항 <span class="font-poppins">3</span></strong></p><p><strong>교육기관명</strong> : 하이미디어인재개발원</p><p><strong>과정명</strong> : <span class="font-poppins">UI</span>/<span class="font-poppins">UX</span> 반응형 웹디자인 &amp; 웹퍼블리싱 <span class="font-poppins">B</span></p><p><strong>교육 기간</strong> : <span class="font-poppins">2020. 06 ~ 2021. 01</span></p><p><strong>내용</strong> : 포토샵, 일러스트, 코딩</p><br><p><strong>교육사항 <span class="font-poppins">4</span></strong></p><p><strong>교육기관명</strong> : 그린컴퓨터아트학원</p><p><strong>과정명</strong> : (<span class="font-poppins">NCS</span>) 경리실무(전산세무, 전산회계, 경리실무) 취업과정</p><p><strong>교육 기간</strong> : <span class="font-poppins">2016. 12 ~ 2017. 02</span></p><p><strong>내용</strong> : 케이렙 및 더존실무 / 전산회계 <span class="font-poppins">1</span>급, 전산세무 <span class="font-poppins">2</span>급 자격취득과정</p>',
       ".about-section .profile-card:nth-of-type(3) .profile-card__title": "자격사항",
       ".about-section .profile-card:nth-of-type(3) .profile-card__body": '<p><strong>취득날짜</strong> : <span class="font-poppins">2016.07</span><br><strong>자격명</strong> : <span class="font-poppins">DIAT</span>-스프레드시트<br><strong>주최처</strong> : 한국정보통신진흥협회</p><p><strong>취득날짜</strong> : <span class="font-poppins">2017.03</span><br><strong>자격명</strong> : 전산회계 <span class="font-poppins">1</span>급<br><strong>주최처</strong> : 한국세무사회</p><p><strong>취득날짜</strong> : <span class="font-poppins">2018.01</span><br><strong>자격명</strong> : <span class="font-poppins">JLPT N2</span><br><strong>주최처</strong> : 공익재단법인 일본국제교육지원협회</p><p><strong>취득날짜</strong> : <span class="font-poppins">2023.07</span><br><strong>자격명</strong> : <span class="font-poppins">GTQ</span> 포토샵 <span class="font-poppins">1</span>급<br><strong>주최처</strong> : 한국생산성본부</p>',
       "#projects-title": "TEAM PROJECTS",
@@ -159,10 +160,10 @@ const translations = {
       ".skill-card:nth-child(1) p": "화면의 구조와 시각적인 요소를 설계합니다.",
       ".skill-card:nth-child(2) p": "디자인을 반응형 웹 화면으로 구현합니다.",
       ".skill-card:nth-child(3) p": "화면의 흐름과 리듬을 고려해 영상을 편집합니다.",
-      "#pictures-title": "Pictures",
-      ".pictures-section > p": "그림으로 남긴 시간 · Hand-drawn moments",
-      "#gallery-title": "LIFE LOG",
-      ".gallery-section > p": "여행부터 취미까지, 일상 속 다양한 시간을 기록합니다.",
+      "#gallery-title": "Gallery",
+      ".gallery-section > p": "그림과 일상으로 남긴 기록입니다.",
+      "#drawings-title": "Drawings",
+      "#life-log-title": "Life Log",
       "#contact-title": "Contact",
       ".contact-panel__title": "LET’S WORK TOGETHER",
       ".contact-panel__description": "새로운 프로젝트와 기회를 기다리고 있습니다.",
@@ -235,8 +236,9 @@ const translations = {
       ".about-section .profile-card:nth-of-type(1) .profile-card__body p:nth-child(6)": "<strong>Location</strong> : Jungnang-gu, Seoul",
       ".about-section .profile-card:nth-of-type(1) .profile-card__body p:nth-child(7)": "<strong>Desired Role</strong> : Web Designer, Web Publisher",
       ".about-section .profile-card:nth-of-type(1) .profile-card__body p:nth-child(8)": '<strong>Portfolio</strong> : <a class="profile-card__link" href="https://github.com/unnyappy87/pro" target="_blank" rel="noopener noreferrer">https://github.com/unnyappy87/pro</a>',
+      ".about-section .profile-card:nth-of-type(1) .profile-card__body p:nth-child(9)": '<strong>Instagram</strong> : <a class="profile-card__link" href="https://www.instagram.com/nyama813/" target="_blank" rel="noopener noreferrer">@nyama813</a>',
       ".about-section .profile-card:nth-of-type(2) .profile-card__title": "Education & Training",
-      ".about-section .profile-card:nth-of-type(2) .profile-card__body": '<p><strong>School</strong> : Far East University</p><p><strong>Major</strong> : Cartoon &amp; Animation</p><p><strong>Period</strong> : <span class="font-poppins">2</span> years</p><p><strong>Status</strong> : Withdrawn</p><br><p><strong>Training <span class="font-poppins">1</span></strong></p><p><strong>Institution</strong> : Green Computer Art Academy</p><p><strong>Course</strong> : <span class="font-poppins">NCS</span> Accounting Practice Employment Course</p><p><strong>Period</strong> : <span class="font-poppins">2016. 12 ~ 2017. 02</span></p><p><strong>Content</strong> : Accounting practice, computerized accounting level 1, computerized tax accounting level 2 certification course</p><br><p><strong>Training <span class="font-poppins">2</span></strong></p><p><strong>Institution</strong> : HiMedia Human Resource Development Institute</p><p><strong>Course</strong> : Responsive Web Design &amp; Web Publishing <span class="font-poppins">B</span> for <span class="font-poppins">UI</span>/<span class="font-poppins">UX</span></p><p><strong>Period</strong> : <span class="font-poppins">2020. 06 ~ 2021. 01</span></p><p><strong>Content</strong> : Photoshop, Illustrator, coding</p><br><p><strong>Training <span class="font-poppins">3</span></strong></p><p><strong>Institution</strong> : Seoul Nambu Technical Education Center</p><p><strong>Course</strong> : Digital Contents Design</p><p><strong>Period</strong> : <span class="font-poppins">2023. 02 ~ 2023. 08</span></p><p><strong>Content</strong> : Digital contents design including Photoshop, Illustrator, and InDesign</p>',
+      ".about-section .profile-card:nth-of-type(2) .profile-card__body": '<p><strong>School</strong> : Far East University</p><p><strong>Major</strong> : Cartoon &amp; Animation</p><p><strong>Period</strong> : <span class="font-poppins">2</span> years</p><p><strong>Status</strong> : Withdrawn</p><br><p><strong>Training <span class="font-poppins">1</span></strong></p><p><strong>Institution</strong> : <span class="font-poppins">MBC</span> Academy Computer Education Center</p><p><strong>Course</strong> : Responsive Web Content Using Chat<span class="font-poppins">GPT</span> and Generative <span class="font-poppins">AI</span></p><p><strong>Period</strong> : <span class="font-poppins">2026. 04 ~ 2026. 10</span></p><p><strong>Content</strong> : Generative <span class="font-poppins">AI</span>, coding, design, and video editing</p><br><p><strong>Training <span class="font-poppins">2</span></strong></p><p><strong>Institution</strong> : Seoul Nambu Technical Education Center</p><p><strong>Course</strong> : Digital Contents Design</p><p><strong>Period</strong> : <span class="font-poppins">2023. 02 ~ 2023. 08</span></p><p><strong>Content</strong> : Digital contents design including Photoshop, Illustrator, and InDesign</p><br><p><strong>Training <span class="font-poppins">3</span></strong></p><p><strong>Institution</strong> : HiMedia Human Resource Development Institute</p><p><strong>Course</strong> : Responsive Web Design &amp; Web Publishing <span class="font-poppins">B</span> for <span class="font-poppins">UI</span>/<span class="font-poppins">UX</span></p><p><strong>Period</strong> : <span class="font-poppins">2020. 06 ~ 2021. 01</span></p><p><strong>Content</strong> : Photoshop, Illustrator, coding</p><br><p><strong>Training <span class="font-poppins">4</span></strong></p><p><strong>Institution</strong> : Green Computer Art Academy</p><p><strong>Course</strong> : <span class="font-poppins">NCS</span> Accounting Practice Employment Course</p><p><strong>Period</strong> : <span class="font-poppins">2016. 12 ~ 2017. 02</span></p><p><strong>Content</strong> : Accounting practice, computerized accounting level 1, computerized tax accounting level 2 certification course</p>',
       ".about-section .profile-card:nth-of-type(3) .profile-card__title": "Certifications",
       ".about-section .profile-card:nth-of-type(3) .profile-card__body": '<p><strong>Date</strong> : <span class="font-poppins">2016.07</span><br><strong>Certification</strong> : <span class="font-poppins">DIAT</span> Spreadsheet<br><strong>Issuer</strong> : Korea Association for ICT Promotion</p><p><strong>Date</strong> : <span class="font-poppins">2017.03</span><br><strong>Certification</strong> : Computerized Accounting Level <span class="font-poppins">1</span><br><strong>Issuer</strong> : Korean Association of Certified Public Tax Accountants</p><p><strong>Date</strong> : <span class="font-poppins">2018.01</span><br><strong>Certification</strong> : <span class="font-poppins">JLPT N2</span><br><strong>Issuer</strong> : Japan Educational Exchanges and Services</p><p><strong>Date</strong> : <span class="font-poppins">2023.07</span><br><strong>Certification</strong> : <span class="font-poppins">GTQ</span> Photoshop Level <span class="font-poppins">1</span><br><strong>Issuer</strong> : Korea Productivity Center</p>',
       "#projects-title": "TEAM PROJECTS",
@@ -255,10 +257,10 @@ const translations = {
       ".skill-card:nth-child(1) p": "I design screen structures and visual elements.",
       ".skill-card:nth-child(2) p": "I turn designs into responsive web interfaces.",
       ".skill-card:nth-child(3) p": "I edit videos with attention to flow and rhythm.",
-      "#pictures-title": "Pictures",
-      ".pictures-section > p": "Hand-drawn moments from different times.",
-      "#gallery-title": "LIFE LOG",
-      ".gallery-section > p": "A record of everyday moments, from travel to hobbies.",
+      "#gallery-title": "Gallery",
+      ".gallery-section > p": "A record of drawings and everyday moments.",
+      "#drawings-title": "Drawings",
+      "#life-log-title": "Life Log",
       "#contact-title": "Contact",
       ".contact-panel__title": "LET’S WORK TOGETHER",
       ".contact-panel__description": "I am open to new projects and opportunities.",
@@ -331,8 +333,9 @@ const translations = {
       ".about-section .profile-card:nth-of-type(1) .profile-card__body p:nth-child(6)": "<strong>居住地</strong> : ソウル市中浪区",
       ".about-section .profile-card:nth-of-type(1) .profile-card__body p:nth-child(7)": "<strong>希望職種</strong> : Webデザイナー、Webパブリッシャー",
       ".about-section .profile-card:nth-of-type(1) .profile-card__body p:nth-child(8)": '<strong>ポートフォリオ</strong> : <a class="profile-card__link" href="https://github.com/unnyappy87/pro" target="_blank" rel="noopener noreferrer">https://github.com/unnyappy87/pro</a>',
+      ".about-section .profile-card:nth-of-type(1) .profile-card__body p:nth-child(9)": '<strong>Instagram</strong> : <a class="profile-card__link" href="https://www.instagram.com/nyama813/" target="_blank" rel="noopener noreferrer">@nyama813</a>',
       ".about-section .profile-card:nth-of-type(2) .profile-card__title": "学歴・教育",
-      ".about-section .profile-card:nth-of-type(2) .profile-card__body": '<p><strong>学校名</strong> : 極東大学</p><p><strong>専攻</strong> : 漫画アニメーション学科</p><p><strong>在学期間</strong> : <span class="font-poppins">2</span>年</p><p><strong>状態</strong> : 中退</p><br><p><strong>教育 <span class="font-poppins">1</span></strong></p><p><strong>教育機関</strong> : グリーンコンピューターアート学院</p><p><strong>課程名</strong> : <span class="font-poppins">NCS</span> 経理実務就職課程</p><p><strong>期間</strong> : <span class="font-poppins">2016. 12 ~ 2017. 02</span></p><p><strong>内容</strong> : 会計実務、電算会計1級、電算税務2級資格取得課程</p><br><p><strong>教育 <span class="font-poppins">2</span></strong></p><p><strong>教育機関</strong> : ハイメディア人材開発院</p><p><strong>課程名</strong> : <span class="font-poppins">UI</span>/<span class="font-poppins">UX</span> レスポンシブWebデザイン &amp; Webパブリッシング <span class="font-poppins">B</span></p><p><strong>期間</strong> : <span class="font-poppins">2020. 06 ~ 2021. 01</span></p><p><strong>内容</strong> : Photoshop、Illustrator、コーディング</p><br><p><strong>教育 <span class="font-poppins">3</span></strong></p><p><strong>教育機関</strong> : ソウル南部技術教育院</p><p><strong>課程名</strong> : デジタルコンテンツデザイン</p><p><strong>期間</strong> : <span class="font-poppins">2023. 02 ~ 2023. 08</span></p><p><strong>内容</strong> : デジタルコンテンツデザイン（Photoshop、Illustrator、InDesign）</p>',
+      ".about-section .profile-card:nth-of-type(2) .profile-card__body": '<p><strong>学校名</strong> : 極東大学</p><p><strong>専攻</strong> : 漫画アニメーション学科</p><p><strong>在学期間</strong> : <span class="font-poppins">2</span>年</p><p><strong>状態</strong> : 中退</p><br><p><strong>教育 <span class="font-poppins">1</span></strong></p><p><strong>教育機関</strong> : <span class="font-poppins">MBC</span>アカデミーコンピューター教育センター</p><p><strong>課程名</strong> : Chat<span class="font-poppins">GPT</span>・生成<span class="font-poppins">AI</span>を活用したレスポンシブWebコンテンツ</p><p><strong>期間</strong> : <span class="font-poppins">2026. 04 ~ 2026. 10</span></p><p><strong>内容</strong> : 生成<span class="font-poppins">AI</span>、コーディング、デザイン、映像編集</p><br><p><strong>教育 <span class="font-poppins">2</span></strong></p><p><strong>教育機関</strong> : ソウル南部技術教育院</p><p><strong>課程名</strong> : デジタルコンテンツデザイン</p><p><strong>期間</strong> : <span class="font-poppins">2023. 02 ~ 2023. 08</span></p><p><strong>内容</strong> : デジタルコンテンツデザイン（Photoshop、Illustrator、InDesign）</p><br><p><strong>教育 <span class="font-poppins">3</span></strong></p><p><strong>教育機関</strong> : ハイメディア人材開発院</p><p><strong>課程名</strong> : <span class="font-poppins">UI</span>/<span class="font-poppins">UX</span> レスポンシブWebデザイン &amp; Webパブリッシング <span class="font-poppins">B</span></p><p><strong>期間</strong> : <span class="font-poppins">2020. 06 ~ 2021. 01</span></p><p><strong>内容</strong> : Photoshop、Illustrator、コーディング</p><br><p><strong>教育 <span class="font-poppins">4</span></strong></p><p><strong>教育機関</strong> : グリーンコンピューターアート学院</p><p><strong>課程名</strong> : <span class="font-poppins">NCS</span> 経理実務就職課程</p><p><strong>期間</strong> : <span class="font-poppins">2016. 12 ~ 2017. 02</span></p><p><strong>内容</strong> : 会計実務、電算会計1級、電算税務2級資格取得課程</p>',
       ".about-section .profile-card:nth-of-type(3) .profile-card__title": "資格",
       ".about-section .profile-card:nth-of-type(3) .profile-card__body": '<p><strong>取得日</strong> : <span class="font-poppins">2016.07</span><br><strong>資格名</strong> : <span class="font-poppins">DIAT</span> スプレッドシート<br><strong>発行機関</strong> : 韓国情報通信振興協会</p><p><strong>取得日</strong> : <span class="font-poppins">2017.03</span><br><strong>資格名</strong> : 電算会計 <span class="font-poppins">1</span>級<br><strong>発行機関</strong> : 韓国税務士会</p><p><strong>取得日</strong> : <span class="font-poppins">2018.01</span><br><strong>資格名</strong> : <span class="font-poppins">JLPT N2</span><br><strong>発行機関</strong> : 日本国際教育支援協会</p><p><strong>取得日</strong> : <span class="font-poppins">2023.07</span><br><strong>資格名</strong> : <span class="font-poppins">GTQ</span> Photoshop <span class="font-poppins">1</span>級<br><strong>発行機関</strong> : 韓国生産性本部</p>',
       "#projects-title": "TEAM PROJECTS",
@@ -351,10 +354,10 @@ const translations = {
       ".skill-card:nth-child(1) p": "画面構成と視覚要素を設計します。",
       ".skill-card:nth-child(2) p": "デザインをレスポンシブWeb画面として実装します。",
       ".skill-card:nth-child(3) p": "画面の流れとリズムを考慮して映像を編集します。",
-      "#pictures-title": "Pictures",
-      ".pictures-section > p": "絵で残した時間 · Hand-drawn moments",
-      "#gallery-title": "LIFE LOG",
-      ".gallery-section > p": "旅行から趣味まで、日常のさまざまな時間を記録しています。",
+      "#gallery-title": "Gallery",
+      ".gallery-section > p": "絵と日常で残した記録です。",
+      "#drawings-title": "Drawings",
+      "#life-log-title": "Life Log",
       "#contact-title": "Contact",
       ".contact-panel__title": "LET’S WORK TOGETHER",
       ".contact-panel__description": "新しいプロジェクトや機会をお待ちしています。",
@@ -805,21 +808,15 @@ function initHorizontalSections() {
       track: document.querySelector(".projects-section__track"),
     },
     {
-      section: document.querySelector(".pictures-section"),
-      viewport: document.querySelector(".pictures-section__viewport"),
-      track: document.querySelector(".pictures-section__grid"),
-    },
-    {
-      section: document.querySelector(".gallery-section"),
-      viewport: document.querySelector(".gallery-section__viewport"),
-      track: document.querySelector(".gallery-section__grid"),
-    },
-    {
       section: document.querySelector(".side-works-section"),
       viewport: document.querySelector(".side-works-section__viewport"),
       track: document.querySelector(".side-works-section__track"),
     },
   ];
+
+  document.querySelectorAll(".gallery-section__viewport").forEach((viewport) => {
+    viewport.style.overflowX = "auto";
+  });
 
   if (prefersReducedMotion.matches) {
     return;
@@ -896,6 +893,163 @@ function initHorizontalSections() {
     }
 
     image.addEventListener("load", refreshScroll, { once: true });
+  });
+}
+
+function initProjectSlideshows() {
+  document.querySelectorAll("[data-slideshow]").forEach((slideshow) => {
+    const viewport = slideshow.querySelector(".project-slideshow__viewport");
+    const track = slideshow.querySelector(".project-slideshow__track");
+    const slides = Array.from(slideshow.querySelectorAll(".project-slideshow__slide"));
+    const previousButton = slideshow.querySelector("[data-slide-prev]");
+    const nextButton = slideshow.querySelector("[data-slide-next]");
+    const currentLabel = slideshow.querySelector("[data-slide-current]");
+    const totalLabel = slideshow.querySelector("[data-slide-total]");
+    const dotsContainer = slideshow.querySelector("[data-slide-dots]");
+
+    if (!viewport || !track || slides.length < 2) {
+      return;
+    }
+
+    let currentIndex = 0;
+    let autoplayTimer = 0;
+    let pointerStartX = null;
+    let isPaused = false;
+    let isVisible = true;
+
+    if (totalLabel) {
+      totalLabel.textContent = String(slides.length);
+    }
+
+    const dots = slides.map((_, index) => {
+      const dot = document.createElement("button");
+      dot.className = "project-slideshow__dot";
+      dot.type = "button";
+      dot.setAttribute("aria-label", `${index + 1}번째 슬라이드 보기`);
+      dot.addEventListener("click", () => goToSlide(index, true));
+      dotsContainer?.append(dot);
+      return dot;
+    });
+
+    const stopAutoplay = () => {
+      window.clearInterval(autoplayTimer);
+      autoplayTimer = 0;
+    };
+
+    const startAutoplay = () => {
+      stopAutoplay();
+
+      if (prefersReducedMotion.matches || isPaused || !isVisible || document.hidden) {
+        return;
+      }
+
+      autoplayTimer = window.setInterval(() => {
+        goToSlide(currentIndex + 1, false);
+      }, 4500);
+    };
+
+    function goToSlide(index, restartAutoplay = true) {
+      currentIndex = (index + slides.length) % slides.length;
+      track.style.transform = `translate3d(-${currentIndex * 100}%, 0, 0)`;
+
+      slides.forEach((slide, slideIndex) => {
+        slide.setAttribute("aria-hidden", String(slideIndex !== currentIndex));
+      });
+
+      dots.forEach((dot, dotIndex) => {
+        const isActive = dotIndex === currentIndex;
+        dot.classList.toggle("is-active", isActive);
+        dot.setAttribute("aria-current", isActive ? "true" : "false");
+      });
+
+      if (currentLabel) {
+        currentLabel.textContent = String(currentIndex + 1);
+      }
+
+      if (restartAutoplay) {
+        startAutoplay();
+      }
+    }
+
+    previousButton?.addEventListener("click", () => goToSlide(currentIndex - 1));
+    nextButton?.addEventListener("click", () => goToSlide(currentIndex + 1));
+
+    slideshow.addEventListener("keydown", (event) => {
+      if (event.key === "ArrowLeft") {
+        event.preventDefault();
+        goToSlide(currentIndex - 1);
+      } else if (event.key === "ArrowRight") {
+        event.preventDefault();
+        goToSlide(currentIndex + 1);
+      }
+    });
+
+    viewport.addEventListener("pointerdown", (event) => {
+      if (event.pointerType === "mouse" && event.button !== 0) {
+        return;
+      }
+
+      pointerStartX = event.clientX;
+    });
+
+    viewport.addEventListener("pointerup", (event) => {
+      if (pointerStartX === null) {
+        return;
+      }
+
+      const distance = event.clientX - pointerStartX;
+      pointerStartX = null;
+
+      if (Math.abs(distance) < 45) {
+        return;
+      }
+
+      goToSlide(currentIndex + (distance < 0 ? 1 : -1));
+    });
+
+    viewport.addEventListener("pointercancel", () => {
+      pointerStartX = null;
+    });
+
+    slideshow.addEventListener("mouseenter", () => {
+      isPaused = true;
+      stopAutoplay();
+    });
+
+    slideshow.addEventListener("mouseleave", () => {
+      isPaused = false;
+      startAutoplay();
+    });
+
+    slideshow.addEventListener("focusin", () => {
+      isPaused = true;
+      stopAutoplay();
+    });
+
+    slideshow.addEventListener("focusout", (event) => {
+      if (slideshow.contains(event.relatedTarget)) {
+        return;
+      }
+
+      isPaused = false;
+      startAutoplay();
+    });
+
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(
+        ([entry]) => {
+          isVisible = entry.isIntersecting;
+          startAutoplay();
+        },
+        { threshold: 0.35 }
+      );
+
+      observer.observe(slideshow);
+    }
+
+    document.addEventListener("visibilitychange", startAutoplay);
+    goToSlide(0, false);
+    startAutoplay();
   });
 }
 
@@ -1208,7 +1362,7 @@ if (window.gsap && window.ScrollTrigger && window.Flip) {
 
 initNovaProjectMedia();
 initHorizontalSections();
+initProjectSlideshows();
 initFlipModal();
-initLotties();
 initRevealMotion();
 initSkillCardMotion();
