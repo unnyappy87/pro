@@ -379,6 +379,27 @@ const translations = {
   },
 };
 
+const profileBirthDateSelector = ".about-section .profile-card:nth-of-type(1) .profile-card__body p:nth-child(2)";
+const profileInstagramSelector = ".about-section .profile-card:nth-of-type(1) .profile-card__body p:nth-child(9)";
+const profileEducationSelector = ".about-section .profile-card:nth-of-type(2) .profile-card__body";
+const defaultBirthDate = document.querySelector(profileBirthDateSelector)?.innerHTML;
+const defaultInstagram = document.querySelector(profileInstagramSelector)?.innerHTML;
+const defaultEducation = document.querySelector(profileEducationSelector)?.innerHTML;
+
+if (defaultBirthDate) {
+  translations.ko.selectors[profileBirthDateSelector] = defaultBirthDate;
+}
+
+if (defaultInstagram) {
+  ["ko", "en", "ja"].forEach((language) => {
+    translations[language].selectors[profileInstagramSelector] = defaultInstagram;
+  });
+}
+
+if (defaultEducation) {
+  translations.ko.selectors[profileEducationSelector] = defaultEducation;
+}
+
 function setContent(selector, content) {
   document.querySelectorAll(selector).forEach((element) => {
     element.innerHTML = content;
@@ -770,6 +791,13 @@ function initHorizontalSections() {
     "projects-section__track"
   );
 
+  createHorizontalTrack(
+    ".side-works-section .section-container",
+    ".project-panel",
+    "side-works-section__viewport",
+    "side-works-section__track"
+  );
+
   const groups = [
     {
       section: document.querySelector(".projects-section"),
@@ -785,6 +813,11 @@ function initHorizontalSections() {
       section: document.querySelector(".gallery-section"),
       viewport: document.querySelector(".gallery-section__viewport"),
       track: document.querySelector(".gallery-section__grid"),
+    },
+    {
+      section: document.querySelector(".side-works-section"),
+      viewport: document.querySelector(".side-works-section__viewport"),
+      track: document.querySelector(".side-works-section__track"),
     },
   ];
 
@@ -828,6 +861,8 @@ function initHorizontalSections() {
     track.horizontalScrollTween = gsap.to(track, {
       x: -moveDistance,
       ease: "none",
+      force3D: true,
+      overwrite: "auto",
       scrollTrigger: {
         trigger: section,
         start: "top 8%",
