@@ -148,13 +148,13 @@ const translations = {
       ".projects-section__heading .section-heading__description": "팀원들과 기획부터 제작까지 함께하며<br>협업 과정 속에서 완성한 프로젝트입니다.",
       "#personal-projects-title": "PERSONAL PROJECTS",
       ".personal-section__heading .section-heading__description": "기획부터 디자인, 개발과 배포까지<br>직접 완성한 개인 프로젝트입니다.",
-      ".projects-section .project-panel:nth-of-type(1) h3": "풀무원 웹사이트 리디자인",
-      ".projects-section .project-panel:nth-of-type(1) .project-button--light": "기획서 보기",
-      ".projects-section .project-panel:nth-of-type(1) .project-button--dark": "사이트 보기",
-      ".projects-section .project-panel:nth-of-type(1) .project-panel__specs": '<li><span>구현 기술</span><strong>HTML · CSS · JavaScript · Figma</strong></li><li><span>작업 기간</span><strong>2026.07 ~ 2026.08</strong></li><li><span>배포 매체</span><strong>웹(PC · 모바일)</strong></li><li><span>본인 기여도</span><strong>13.5%</strong></li><li><span>프로그램 호환성</span><strong>Chrome</strong></li><li><span>페이지 수</span><strong>1페이지</strong></li><li class="project-panel__feature"><span>담당 역할</span><strong>사회책임경영 페이지 디자인 및 구현</strong></li><li class="project-panel__feature"><span>특징</span><strong>친환경 브랜드 가치 전달 중심 UI 개선, 웹 접근성 향상, 반응형 레이아웃 적용</strong></li>',
-      ".projects-section .project-panel:nth-of-type(2) h3": "풀무원 UI/UX 리디자인",
-      ".projects-section .project-panel:nth-of-type(2) .project-button--dark": "구현화면 보기",
-      ".projects-section .project-panel:nth-of-type(2) .project-panel__specs": '<li><span>구현 기술</span><strong>Figma</strong></li><li><span>작업 기간</span><strong>1주</strong></li><li><span>배포 매체</span><strong>웹(PC · 모바일)</strong></li><li><span>본인 기여도</span><strong>13.5%</strong></li><li><span>프로그램 호환성</span><strong>Chrome</strong></li><li><span>페이지 수</span><strong>1페이지</strong></li><li class="project-panel__feature"><span>특징</span><strong>사용자 경험 중심 UI/UX 개선, 인터렉션 디자인, 프로토타입 제작</strong></li>',
+      "#pulmuone-website h3": "풀무원 웹사이트 리디자인",
+      "#pulmuone-website .project-button--light": "기획서 보기",
+      "#pulmuone-website .project-button--dark": "사이트 보기",
+      "#pulmuone-website .project-panel__specs": '<li><span>구현 기술</span><strong>HTML · CSS · JavaScript · Figma</strong></li><li><span>작업 기간</span><strong>2026.07 ~ 2026.08</strong></li><li><span>배포 매체</span><strong>웹(PC · 모바일)</strong></li><li><span>본인 기여도</span><strong>13.5%</strong></li><li><span>프로그램 호환성</span><strong>Chrome</strong></li><li><span>페이지 수</span><strong>1페이지</strong></li><li class="project-panel__feature"><span>담당 역할</span><strong>사회책임경영 페이지 디자인 및 구현</strong></li><li class="project-panel__feature"><span>특징</span><strong>친환경 브랜드 가치 전달 중심 UI 개선, 웹 접근성 향상, 반응형 레이아웃 적용</strong></li>',
+      "#pulmuone-design h3": "풀무원 UI/UX 리디자인",
+      "#pulmuone-design .project-button--dark": "구현화면 보기",
+      "#pulmuone-design .project-panel__specs": '<li><span>구현 기술</span><strong>Figma</strong></li><li><span>작업 기간</span><strong>1주</strong></li><li><span>배포 매체</span><strong>웹(PC · 모바일)</strong></li><li><span>본인 기여도</span><strong>13.5%</strong></li><li><span>프로그램 호환성</span><strong>Chrome</strong></li><li><span>페이지 수</span><strong>1페이지</strong></li><li class="project-panel__feature"><span>특징</span><strong>사용자 경험 중심 UI/UX 개선, 인터렉션 디자인, 프로토타입 제작</strong></li>',
       "#skills-title": "Skills",
       ".skills-section__description": "디자인, 웹 퍼블리싱, 영상 제작에 필요한 다양한 툴과 기술을 활용할 수 있습니다.",
       ".skill-card:nth-child(1) p": "화면의 구조와 시각적인 요소를 설계합니다.",
@@ -245,13 +245,13 @@ const translations = {
       ".projects-section__heading .section-heading__description": "Projects completed through teamwork,<br>from planning to production.",
       "#personal-projects-title": "PERSONAL PROJECTS",
       ".personal-section__heading .section-heading__description": "A personal project completed independently,<br>from planning and design to development and deployment.",
-      ".projects-section .project-panel:nth-of-type(1) h3": "Pulmuone Website Redesign",
-      ".projects-section .project-panel:nth-of-type(1) .project-button--light": "View Proposal",
-      ".projects-section .project-panel:nth-of-type(1) .project-button--dark": "View Site",
-      ".projects-section .project-panel:nth-of-type(1) .project-panel__specs": '<li><span>Tech Stack</span><strong>HTML · CSS · JavaScript · Figma</strong></li><li><span>Period</span><strong>2026.07 ~ 2026.08</strong></li><li><span>Platform</span><strong>Web (PC · Mobile)</strong></li><li><span>Contribution</span><strong>13.5%</strong></li><li><span>Compatibility</span><strong>Chrome</strong></li><li><span>Pages</span><strong>1 page</strong></li><li class="project-panel__feature"><span>Role</span><strong>Designed and implemented the Corporate Social Responsibility page</strong></li><li class="project-panel__feature"><span>Features</span><strong>Improved UI focused on eco-friendly brand value, accessibility, and responsive layout</strong></li>',
-      ".projects-section .project-panel:nth-of-type(2) h3": "Pulmuone UI/UX Redesign",
-      ".projects-section .project-panel:nth-of-type(2) .project-button--dark": "View Prototype",
-      ".projects-section .project-panel:nth-of-type(2) .project-panel__specs": '<li><span>Tool</span><strong>Figma</strong></li><li><span>Period</span><strong>1 week</strong></li><li><span>Platform</span><strong>Web (PC · Mobile)</strong></li><li><span>Contribution</span><strong>13.5%</strong></li><li><span>Compatibility</span><strong>Chrome</strong></li><li><span>Pages</span><strong>1 page</strong></li><li class="project-panel__feature"><span>Features</span><strong>User-centered UI/UX improvement, interaction design, and prototyping</strong></li>',
+      "#pulmuone-website h3": "Pulmuone Website Redesign",
+      "#pulmuone-website .project-button--light": "View Proposal",
+      "#pulmuone-website .project-button--dark": "View Site",
+      "#pulmuone-website .project-panel__specs": '<li><span>Tech Stack</span><strong>HTML · CSS · JavaScript · Figma</strong></li><li><span>Period</span><strong>2026.07 ~ 2026.08</strong></li><li><span>Platform</span><strong>Web (PC · Mobile)</strong></li><li><span>Contribution</span><strong>13.5%</strong></li><li><span>Compatibility</span><strong>Chrome</strong></li><li><span>Pages</span><strong>1 page</strong></li><li class="project-panel__feature"><span>Role</span><strong>Designed and implemented the Corporate Social Responsibility page</strong></li><li class="project-panel__feature"><span>Features</span><strong>Improved UI focused on eco-friendly brand value, accessibility, and responsive layout</strong></li>',
+      "#pulmuone-design h3": "Pulmuone UI/UX Redesign",
+      "#pulmuone-design .project-button--dark": "View Prototype",
+      "#pulmuone-design .project-panel__specs": '<li><span>Tool</span><strong>Figma</strong></li><li><span>Period</span><strong>1 week</strong></li><li><span>Platform</span><strong>Web (PC · Mobile)</strong></li><li><span>Contribution</span><strong>13.5%</strong></li><li><span>Compatibility</span><strong>Chrome</strong></li><li><span>Pages</span><strong>1 page</strong></li><li class="project-panel__feature"><span>Features</span><strong>User-centered UI/UX improvement, interaction design, and prototyping</strong></li>',
       "#skills-title": "Skills",
       ".skills-section__description": "I can use a range of tools and skills for design, web publishing, and video production.",
       ".skill-card:nth-child(1) p": "I design screen structures and visual elements.",
@@ -342,13 +342,13 @@ const translations = {
       ".projects-section__heading .section-heading__description": "企画から制作までチームで進め、<br>協業の中で完成させたプロジェクトです。",
       "#personal-projects-title": "PERSONAL PROJECTS",
       ".personal-section__heading .section-heading__description": "企画・デザインから開発・配布まで、<br>一人で完成させた個人プロジェクトです。",
-      ".projects-section .project-panel:nth-of-type(1) h3": "プルムウォン Webサイトリデザイン",
-      ".projects-section .project-panel:nth-of-type(1) .project-button--light": "企画書を見る",
-      ".projects-section .project-panel:nth-of-type(1) .project-button--dark": "サイトを見る",
-      ".projects-section .project-panel:nth-of-type(1) .project-panel__specs": '<li><span>使用技術</span><strong>HTML · CSS · JavaScript · Figma</strong></li><li><span>制作期間</span><strong>2026.07 ~ 2026.08</strong></li><li><span>対応媒体</span><strong>Web（PC · Mobile）</strong></li><li><span>担当比率</span><strong>13.5%</strong></li><li><span>互換ブラウザ</span><strong>Chrome</strong></li><li><span>ページ数</span><strong>1ページ</strong></li><li class="project-panel__feature"><span>担当</span><strong>社会的責任経営ページのデザインと実装</strong></li><li class="project-panel__feature"><span>特徴</span><strong>環境にやさしいブランド価値を伝えるUI改善、アクセシビリティ向上、レスポンシブレイアウト適用</strong></li>',
-      ".projects-section .project-panel:nth-of-type(2) h3": "プルムウォン UI/UXリデザイン",
-      ".projects-section .project-panel:nth-of-type(2) .project-button--dark": "実装画面を見る",
-      ".projects-section .project-panel:nth-of-type(2) .project-panel__specs": '<li><span>使用ツール</span><strong>Figma</strong></li><li><span>制作期間</span><strong>1週間</strong></li><li><span>対応媒体</span><strong>Web（PC · Mobile）</strong></li><li><span>担当比率</span><strong>13.5%</strong></li><li><span>互換ブラウザ</span><strong>Chrome</strong></li><li><span>ページ数</span><strong>1ページ</strong></li><li class="project-panel__feature"><span>特徴</span><strong>ユーザー体験中心のUI/UX改善、インタラクションデザイン、プロトタイプ制作</strong></li>',
+      "#pulmuone-website h3": "プルムウォン Webサイトリデザイン",
+      "#pulmuone-website .project-button--light": "企画書を見る",
+      "#pulmuone-website .project-button--dark": "サイトを見る",
+      "#pulmuone-website .project-panel__specs": '<li><span>使用技術</span><strong>HTML · CSS · JavaScript · Figma</strong></li><li><span>制作期間</span><strong>2026.07 ~ 2026.08</strong></li><li><span>対応媒体</span><strong>Web（PC · Mobile）</strong></li><li><span>担当比率</span><strong>13.5%</strong></li><li><span>互換ブラウザ</span><strong>Chrome</strong></li><li><span>ページ数</span><strong>1ページ</strong></li><li class="project-panel__feature"><span>担当</span><strong>社会的責任経営ページのデザインと実装</strong></li><li class="project-panel__feature"><span>特徴</span><strong>環境にやさしいブランド価値を伝えるUI改善、アクセシビリティ向上、レスポンシブレイアウト適用</strong></li>',
+      "#pulmuone-design h3": "プルムウォン UI/UXリデザイン",
+      "#pulmuone-design .project-button--dark": "実装画面を見る",
+      "#pulmuone-design .project-panel__specs": '<li><span>使用ツール</span><strong>Figma</strong></li><li><span>制作期間</span><strong>1週間</strong></li><li><span>対応媒体</span><strong>Web（PC · Mobile）</strong></li><li><span>担当比率</span><strong>13.5%</strong></li><li><span>互換ブラウザ</span><strong>Chrome</strong></li><li><span>ページ数</span><strong>1ページ</strong></li><li class="project-panel__feature"><span>特徴</span><strong>ユーザー体験中心のUI/UX改善、インタラクションデザイン、プロトタイプ制作</strong></li>',
       "#skills-title": "Skills",
       ".skills-section__description": "デザイン、Webパブリッシング、映像制作に必要なさまざまなツールとスキルを活用できます。",
       ".skill-card:nth-child(1) p": "画面構成と視覚要素を設計します。",
@@ -788,13 +788,6 @@ function createHorizontalTrack(sectionSelector, itemSelector, viewportClass, tra
 
 function initHorizontalSections() {
   createHorizontalTrack(
-    ".projects-section__carousel",
-    ".project-panel",
-    "projects-section__viewport",
-    "projects-section__track"
-  );
-
-  createHorizontalTrack(
     ".side-works-section__carousel",
     ".project-panel",
     "side-works-section__viewport",
@@ -802,11 +795,6 @@ function initHorizontalSections() {
   );
 
   const groups = [
-    {
-      section: document.querySelector(".projects-section__carousel"),
-      viewport: document.querySelector(".projects-section__viewport"),
-      track: document.querySelector(".projects-section__track"),
-    },
     {
       section: document.querySelector(".side-works-section__carousel"),
       viewport: document.querySelector(".side-works-section__viewport"),
@@ -915,10 +903,14 @@ function initProjectSlideshows() {
     const currentLabel = slideshow.querySelector("[data-slide-current]");
     const totalLabel = slideshow.querySelector("[data-slide-total]");
     const dotsContainer = slideshow.querySelector("[data-slide-dots]");
+    const manualSlideshow = slideshow.hasAttribute("data-manual-slideshow");
 
     if (!viewport || !track || slides.length < 2) {
       return;
     }
+
+    slideshow.classList.add("is-slideshow-ready");
+    slideshow.querySelector("[data-slideshow-controls]")?.removeAttribute("hidden");
 
     let currentIndex = 0;
     let autoplayTimer = 0;
@@ -948,7 +940,7 @@ function initProjectSlideshows() {
     const startAutoplay = () => {
       stopAutoplay();
 
-      if (prefersReducedMotion.matches || isPaused || !isVisible || document.hidden) {
+      if (manualSlideshow || prefersReducedMotion.matches || isPaused || !isVisible || document.hidden) {
         return;
       }
 
@@ -963,6 +955,9 @@ function initProjectSlideshows() {
 
       slides.forEach((slide, slideIndex) => {
         slide.setAttribute("aria-hidden", String(slideIndex !== currentIndex));
+        if (manualSlideshow) {
+          slide.inert = slideIndex !== currentIndex;
+        }
       });
 
       dots.forEach((dot, dotIndex) => {
@@ -982,6 +977,20 @@ function initProjectSlideshows() {
 
     previousButton?.addEventListener("click", () => goToSlide(currentIndex - 1));
     nextButton?.addEventListener("click", () => goToSlide(currentIndex + 1));
+
+    const openLinkedSlide = (link) => {
+      const index = slides.findIndex((slide) => slide.id === link.dataset.slideTarget);
+      if (index >= 0) {
+        goToSlide(index, false);
+      }
+    };
+
+    slideshow.querySelectorAll("[data-slide-target]").forEach((link) => {
+      link.addEventListener("click", () => openLinkedSlide(link));
+      if (link.getAttribute("href") === window.location.hash) {
+        openLinkedSlide(link);
+      }
+    });
 
     slideshow.addEventListener("keydown", (event) => {
       if (event.key === "ArrowLeft") {
@@ -1057,7 +1066,7 @@ function initProjectSlideshows() {
     }
 
     document.addEventListener("visibilitychange", startAutoplay);
-    goToSlide(0, false);
+    goToSlide(currentIndex, false);
     startAutoplay();
   });
 }
@@ -1087,7 +1096,7 @@ function initFlipModal() {
   const getInteractiveCards = () =>
     Array.from(
       document.querySelectorAll(
-        ".project-panel, .personal-card, .pictures-section__grid figure, .gallery-section__grid figure"
+        ".project-panel:not(.projects-section .project-panel), .personal-card, .pictures-section__grid figure, .gallery-section__grid figure"
       )
     );
 

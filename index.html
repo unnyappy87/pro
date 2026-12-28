@@ -15,7 +15,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/fonts-archive/Paperlogy/Paperlogy.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
-    <link rel="stylesheet" href="./assets/css/styles.css?v=skill-motion-side-works">
+    <link rel="stylesheet" href="./assets/css/styles.css?v=team-project-slides">
   </head>
   <body>
     <a class="skip-link" href="#home">본문으로 이동</a>
@@ -175,15 +175,22 @@
       </section>
 
       <section class="projects-section" id="projects" data-nav-section="projects" aria-labelledby="projects-title" data-node-id="6985:2704">
-        <div class="section-container">
+        <div class="section-container" data-slideshow data-manual-slideshow>
           <div class="section-heading projects-section__heading">
             <h2 class="section-heading__title" id="projects-title">TEAM PROJECTS</h2>
             <p class="section-heading__description">팀원들과 기획부터 제작까지 함께하며<br>협업 과정 속에서 완성한 프로젝트입니다.</p>
-            <a class="projects-section__jump" href="#that-day-projects" lang="ko">그 때 그 곳 작업 바로 보기 ↓</a>
+            <a class="projects-section__jump" href="#that-day-projects" data-slide-target="that-day-design" lang="ko">그 때 그 곳 작업 바로 보기 ↓</a>
           </div>
 
-          <div class="projects-section__carousel">
-          <article class="project-panel section-card" data-node-id="6985:2959">
+          <div id="that-day-projects">
+          <div class="projects-section__controls" data-slideshow-controls hidden>
+            <button class="projects-section__step" type="button" data-slide-prev aria-controls="team-project-slides" aria-label="이전 팀 프로젝트">‹</button>
+            <span aria-live="polite"><span data-slide-current>1</span> / <span data-slide-total>4</span></span>
+            <button class="projects-section__step" type="button" data-slide-next aria-controls="team-project-slides" aria-label="다음 팀 프로젝트">›</button>
+          </div>
+          <div class="project-slideshow__viewport projects-section__viewport">
+          <div class="project-slideshow__track" id="team-project-slides">
+          <article class="project-panel section-card project-slideshow__slide" id="pulmuone-website" data-node-id="6985:2959">
             <div class="project-panel__copy">
               <div class="project-panel__badges">
                 <span class="badge badge--soft">Project01</span>
@@ -211,7 +218,7 @@
             </figure>
           </article>
 
-          <article class="project-panel section-card project-panel--reverse" data-node-id="6985:3020">
+          <article class="project-panel section-card project-panel--reverse project-slideshow__slide" id="pulmuone-design" data-node-id="6985:3020">
             <figure class="project-panel__image">
               <img src="./assets/images/project-pulmuone.png" alt="풀무원 UI/UX 리디자인 화면" loading="lazy" decoding="async">
             </figure>
@@ -237,9 +244,7 @@
             </div>
           </article>
 
-          </div>
-          <div class="projects-section__featured" id="that-day-projects">
-          <article class="project-panel section-card project-panel--that-day" id="that-day-design" aria-labelledby="that-day-design-title" lang="ko">
+          <article class="project-panel section-card project-slideshow__slide" id="that-day-design" aria-labelledby="that-day-design-title" lang="ko">
             <div class="project-panel__copy">
               <div class="project-panel__badges">
                 <span class="badge badge--soft">Project03</span>
@@ -265,7 +270,7 @@
             </figure>
           </article>
 
-          <article class="project-panel section-card project-panel--reverse project-panel--that-day" id="that-day-website" aria-labelledby="that-day-website-title" lang="ko">
+          <article class="project-panel section-card project-panel--reverse project-slideshow__slide" id="that-day-website" aria-labelledby="that-day-website-title" lang="ko">
             <figure class="project-panel__image project-panel__image--that-day">
               <img src="./assets/images/that-day-explore.jpg" alt="그 때 그 곳 현장체험담 데스크톱 목업" width="1800" height="1200" loading="lazy" decoding="async">
             </figure>
@@ -293,6 +298,8 @@
               </ul>
             </div>
           </article>
+          </div>
+          </div>
           </div>
         </div>
       </section>
@@ -660,6 +667,6 @@
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/Flip.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
     <script src="https://www.google.com/recaptcha/api.js" async defer></script>
-    <script src="./assets/js/main.js?v=skill-motion-side-works"></script>
+    <script src="./assets/js/main.js?v=team-project-slides"></script>
   </body>
 </html>

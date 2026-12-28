@@ -840,14 +840,39 @@ button.button {
 }
 
 .projects-section__viewport {
-  width: 100%;
-  margin-top: 0;
+  border-radius: 13px;
 }
 
-.projects-section__track .project-panel {
-  width: min(1180px, calc(100vw - 160px));
-  flex: 0 0 min(1180px, calc(100vw - 160px));
+.projects-section__viewport .project-panel {
+  height: auto;
   margin-top: 0;
+  min-width: 0;
+  background: var(--color-bg-white);
+  cursor: default;
+}
+
+.projects-section [data-slideshow]:not(.is-slideshow-ready) .project-slideshow__track {
+  display: grid;
+  gap: 24px;
+}
+
+.projects-section__controls:not([hidden]) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.projects-section__step {
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--color-text-dark);
+  border-radius: var(--radius-full);
+  background: var(--color-bg-white);
+  color: var(--color-text-dark);
+  font-size: 1.65rem;
+  cursor: pointer;
 }
 
 .project-panel {
@@ -1004,11 +1029,6 @@ button.button {
   font-size: 0.875rem;
 }
 
-.projects-section__featured {
-  margin-top: clamp(28px, 5vw, 64px);
-  scroll-margin-top: 100px;
-}
-
 .projects-section__jump {
   display: inline-block;
   margin-top: 12px;
@@ -1018,17 +1038,17 @@ button.button {
 }
 
 @media (min-width: 1101px) {
-  .project-panel--that-day {
+  .projects-section__viewport .project-panel {
     grid-template-columns: minmax(0, 0.9fr) minmax(0, 1fr);
     gap: clamp(24px, 4vw, 64px);
     padding-inline: clamp(32px, 5vw, 80px);
   }
 
-  .project-panel--that-day.project-panel--reverse {
+  .projects-section__viewport .project-panel--reverse {
     grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
   }
 
-  .project-panel--that-day .project-panel__badges {
+  .projects-section__viewport .project-panel__badges {
     flex-wrap: wrap;
   }
 }
@@ -2560,22 +2580,16 @@ body.is-frame-dimmed .gallery-section__grid figure:not(.is-flip-active) {
     padding: 28px 16px;
   }
 
-  .projects-section__viewport {
-    overflow: visible;
-  }
-
   .side-works-section__viewport {
     overflow: visible;
     scroll-snap-type: none;
   }
 
-  .projects-section__track,
   .side-works-section__track {
     display: block;
     width: 100%;
   }
 
-  .projects-section__track .project-panel,
   .side-works-section__track .project-panel {
     width: 100%;
     flex: 0 0 auto;
