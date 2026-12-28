@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="지도 아카이브 그 때 그 곳의 사건 상세 디자인, 현장체험담과 나의 활동 구현을 소개합니다.">
+  <title>그 때 그 곳 | 이수지 포트폴리오</title>
+  <link rel="stylesheet" href="./assets/css/that-day.css">
+</head>
+<body>
+  <header class="page-top wrap">
+    <a href="./index.html#projects">← 팀 프로젝트</a>
+    <span>이수지 포트폴리오</span>
+  </header>
+  <main class="wrap">
+    <div class="hero">
+      <p class="eyebrow">지도 기반 아카이브 · 팀 프로젝트</p>
+      <h1>그 때 그 곳</h1>
+      <p class="lead">지금 서 있는 장소의 과거를 발견하고, 현장 경험과 방문 기록을 남기는 지도 아카이브입니다.</p>
+      <p>사건 상세 UI/UX 디자인부터 현장체험담과 나의 활동의 반응형 웹 구현까지 참여했습니다.</p>
+      <nav class="section-links" aria-label="작업 순서">
+        <a href="#incident">사건 상세</a>
+        <a href="#explore">현장체험담</a>
+        <a href="#my-activity">나의 활동</a>
+      </nav>
+    </div>
+
+    <section class="case-section" id="incident" aria-labelledby="incident-title">
+      <p class="eyebrow">UI/UX 디자인</p>
+      <h2 id="incident-title">사건 상세</h2>
+      <p>지도에서 선택한 사건의 핵심 정보를 먼저 읽고, 본문과 출처를 차례로 확인할 수 있도록 정보의 순서를 설계했습니다.</p>
+      <dl class="detail-structure">
+        <div><dt>사건 개요</dt><dd>제목과 발생 시점, 장소를 모아 어떤 기록을 열었는지 빠르게 파악합니다.</dd></div>
+        <div><dt>본문과 출처</dt><dd>사건의 맥락을 읽고 근거가 된 자료와 신뢰도 정보를 확인합니다.</dd></div>
+        <div><dt>방문과 공유</dt><dd>장소를 확인한 뒤 현장 방문 기록과 체험담으로 이어집니다.</dd></div>
+      </dl>
+      <p class="case-note">아래 링크의 화면은 운영 서비스에서 확인할 수 있는 사건 상세 예시입니다.</p>
+      <a class="action" href="https://that-day-that-place.bluepaun.com/incident/0005" target="_blank" rel="noopener noreferrer">서비스의 사건 상세 예시 보기 ↗</a>
+      <p><a href="#explore">다음 작업 · 현장체험담 ↓</a></p>
+    </section>
+
+    <section class="case-section" id="explore" aria-labelledby="explore-title">
+      <p class="eyebrow">반응형 웹 구현</p>
+      <h2 id="explore-title">현장체험담</h2>
+      <p>장소·사건·체험담 통합 검색에 카테고리와 서울 지역 필터를 연결했습니다. 좁은 화면에서는 피드를 한 열로, 넓은 화면에서는 두 열로 배치하고 출처가 있는 서울 기록을 소개했습니다.</p>
+      <figure>
+        <img src="./assets/images/that-day-explore.jpg" alt="검색과 지역 필터 아래에 테마 컬렉션과 서울 기록 카드가 배치된 현장체험담 목업" width="1800" height="1200" loading="lazy" decoding="async">
+        <figcaption>현장체험담 데스크톱 목업</figcaption>
+      </figure>
+      <a class="action" href="https://www.figma.com/design/6a4DsaqAbzA089gHVQDo0s/horre?node-id=169-419" target="_blank" rel="noopener noreferrer">현장체험담 Figma 보기 ↗</a>
+      <p><a href="#my-activity">다음 작업 · 나의 활동 ↓</a></p>
+    </section>
+
+    <section class="case-section" id="my-activity" aria-labelledby="activity-title">
+      <p class="eyebrow">반응형 웹 구현</p>
+      <h2 id="activity-title">나의 활동</h2>
+      <p>회원별 방문 기록, 활동 탭, 배지와 인증서 화면을 구현했습니다. 활동 탭은 해당 섹션으로 이동하고, 방문 기록 목록은 카테고리와 기간으로 좁히거나 날짜순으로 정렬할 수 있습니다.</p>
+      <figure>
+        <img src="./assets/images/that-day-my.jpg" alt="프로필, 활동 통계와 탭, 방문 핀 지도 및 방문 목록이 배치된 나의 활동 목업" width="1800" height="1200" loading="lazy" decoding="async">
+        <figcaption>나의 활동 데스크톱 목업</figcaption>
+      </figure>
+      <a class="action" href="https://www.figma.com/design/6a4DsaqAbzA089gHVQDo0s/horre?node-id=240-1187" target="_blank" rel="noopener noreferrer">나의 활동 Figma 보기 ↗</a>
+    </section>
+  </main>
+  <footer class="wrap page-footer">
+    <a href="https://that-day-that-place.bluepaun.com/" target="_blank" rel="noopener noreferrer">웹사이트 보기 ↗</a>
+    <a href="https://www.figma.com/design/6a4DsaqAbzA089gHVQDo0s/horre?node-id=250-407" target="_blank" rel="noopener noreferrer">후속 화면 Figma 모아보기 ↗</a>
+    <a href="./that-day-that-place-ai-log.html">AI 활용 기록 보기</a>
+    <a href="./index.html#projects">팀 프로젝트로 돌아가기</a>
+  </footer>
+</body>
+</html>

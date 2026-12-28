@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="그 때 그 곳의 기획, Figma 디자인, 웹 구현과 검증을 정리한 AI 활용 기록입니다.">
+  <title>AI 활용 기록 | 그 때 그 곳</title>
+  <link rel="stylesheet" href="./assets/css/that-day.css">
+</head>
+<body>
+  <header class="page-top wrap log-wrap">
+    <a href="./index.html#projects">← 팀 프로젝트</a>
+    <a href="./that-day-that-place.html">작업 소개</a>
+  </header>
+  <main class="wrap log-wrap">
+    <div class="hero">
+      <p class="eyebrow">그 때 그 곳</p>
+      <h1>AI 활용 기록</h1>
+      <p class="lead">기획과 Figma 시안부터 웹 구현, 팀 리뷰, 포트폴리오 편입까지의 작업 대화입니다.</p>
+      <p>프로젝트 문서, 기존 대화 기록과 확인할 수 있었던 채팅을 토대로 재구성한 요약입니다.</p>
+    </div>
+    <section class="log-section">
+      <h2>서비스 정의와 Figma 시안</h2>
+      <p class="dialogue"><b>사용자</b> 협업 사이트의 소개와 목적을 쓰려면 어떤 자료를 먼저 봐야 하는지 확인하고, 프로젝트 문서로 만들어 줘. 파일명에는 작업자 이름도 붙여 줘.</p>
+      <p class="dialogue dialogue--assistant"><b>Codex</b> 기획 README와 화면 명세를 기준으로 지역의 기억을 위치와 시간으로 탐색하는 지도 아카이브라는 소개를 작성했어. 출처 확인과 현장 방문, 이용자 제보까지 목적에 담았고 문서는 fc588da에 기록됐어.</p>
+      <p class="dialogue"><b>사용자</b> 데스크톱·모바일에 이어 태블릿 Lo-Fi도 만들고 싶어. 현장체험담 화면의 헤더와 탐색 메뉴, 본문이 너무 몰리거나 넓어 보이지 않게 맞춰 줘.</p>
+      <p class="dialogue dialogue--assistant"><b>Codex</b> 현장체험담은 검색과 기록 발견, 나의 활동은 방문 현황과 핀 지도를 중심으로 잡았어. 태블릿은 별도 프레임에서 정보 밀도와 열 수를 조절하는 방향을 정리했어.</p>
+      <p class="dialogue"><b>사용자</b> 첨부한 핀 디자인을 알맞은 화면에 적용하고, 데스크톱 화면에 들어갈 후속 콘텐츠를 태블릿과 모바일에도 반영해 줘.</p>
+      <p class="dialogue dialogue--assistant"><b>Codex</b> 나의 활동에는 골드 방문 핀과 날짜 라벨을, 현장체험담 지도에는 A/B/C 등급 핀과 현재 위치 표시를 적용했어. 현장 노트와 탐방 가이드, 활동 타임라인도 기기별 열 수와 줄바꿈에 맞춰 배치했어.</p>
+    </section>
+
+    <section class="log-section">
+      <h2>Figma와 작업 범위</h2>
+      <p class="dialogue"><b>사용자</b> <a href="https://www.figma.com/design/6a4DsaqAbzA089gHVQDo0s/horre?node-id=169-419" target="_blank" rel="noopener noreferrer">현장체험담</a>과 <a href="https://www.figma.com/design/6a4DsaqAbzA089gHVQDo0s/horre?node-id=240-1187" target="_blank" rel="noopener noreferrer">나의 활동</a>을 구현해 줘. 각 링크 안의 모바일·태블릿·데스크탑을 따로 읽고, 먼저 코드 없이 디자인·데이터·파일 계획을 보여줘.</p>
+      <p class="dialogue dialogue--assistant"><b>Codex</b> 현장체험담은 428·1024·1920px, 나의 활동은 428·834·1440px의 개별 시안이었어. 당시 체크아웃은 HTML/CSS/JS 정적 프로토타입이었고, 예정된 Next.js 앱 구조는 없었어. 동작이 불명확한 작성·사진 첨부·마커·상세 이동은 확인 대상으로 분리했어.</p>
+      <p class="dialogue"><b>사용자</b> 현재 체크아웃이 작업 대상이야. Next.js 전환은 보류하고 기존 스택과 <code>feat/explore-my-activity</code>에서 진행해. 공통 파일 변경은 먼저 알려줘. 단계마다 결과를 보고하고 다음 승인을 기다려.</p>
+    </section>
+
+    <section class="log-section">
+      <h2>현장체험담 프로토타입</h2>
+      <p class="dialogue"><b>사용자</b> 현장체험담 레이아웃만 먼저 만들어 줘.</p>
+      <p class="dialogue dialogue--assistant"><b>Codex</b> <code>/#explore</code>에 모바일·태블릿 1열과 데스크탑 컬렉션 사이드바·피드 2열을 만들었어. 12개 너비에서 문서 가로 넘침과 기존 해시 라우팅을 확인했어.</p>
+      <p class="dialogue"><b>사용자</b> 레이아웃 확인했어. Figma 시안대로 UI를 채워 줘.</p>
+      <p class="dialogue dialogue--assistant"><b>Codex</b> 피드·컬렉션·추천 기록·노트·가이드와 지도 개략도를 채웠어. 세 기준 너비에서 첫 카드와 이미지 슬롯 치수를 확인했고, 당시 로딩되지 않는 Figma 폰트는 알려줬어.</p>
+      <p class="dialogue"><b>사용자</b> UI 확인했어. 검색·필터·정렬부터 연결해 줘. 미확정 동작은 먼저 알려줘.</p>
+      <p class="dialogue dialogue--assistant"><b>Codex</b> 검색어·카테고리·지역 조합, 최신순·샘플 인기순, 더 보기, 빈 결과와 초기화를 구현했어. URL에서 검색 조건을 복원할 수 있어. 작성·첨부·지도 마커와 상세 이동은 보류했어.</p>
+    </section>
+
+    <section class="log-section">
+      <h2>나의 활동 프로토타입</h2>
+      <p class="dialogue"><b>사용자</b> 현장체험담 인터랙션 확인했어. 나의 활동 레이아웃만 시작해 줘. 계속해.</p>
+      <p class="dialogue dialogue--assistant"><b>Codex</b> <code>/#my</code>에서 프로필이 모바일·태블릿에서는 제목 아래, 데스크탑에서는 왼쪽 사이드바에 오도록 구성했어. 방문 목록 위치와 카드 열 수도 기기별로 바뀌고, 지도 북마크는 기존대로 동작하는 것을 확인했어.</p>
+      <p class="dialogue"><b>사용자</b> 레이아웃 확인했어. 나의 활동 UI를 구현해 줘.</p>
+      <p class="dialogue dialogue--assistant"><b>Codex</b> 프로필, 방문 개략도, 뱃지, 인증서, 내 체험담, 통계, 타임라인을 시안의 샘플로 채웠어. 아바타와 인증서 에셋은 기기별 크기로 연결했어.</p>
+      <p class="dialogue"><b>사용자</b> 활동 탭·방문 필터·정렬부터 연결해 줘.</p>
+      <p class="dialogue dialogue--assistant"><b>Codex</b> 탭을 누르면 해당 섹션으로 이동하고 키보드 포커스가 제목으로 가게 했어. 방문 기록 목록에는 카테고리와 서울 날짜 기준 최근 30일·90일 필터, 양방향 날짜 정렬을 연결했어. 지도 모드 전환과 상세 이동은 보류했어.</p>
+    </section>
+
+    <section class="log-section">
+      <h2>전체 검증과 GitHub 리뷰</h2>
+      <p class="dialogue"><b>사용자</b> 두 화면을 종합 검증하고 핀·뱃지를 확인해 줘. 탐색에서 지도 외 콘텐츠가 안 보여.</p>
+      <p class="dialogue dialogue--assistant"><b>Codex</b> 파일을 직접 열 때 JavaScript 모듈이 차단되어 지도 외 콘텐츠가 비는 문제를 재현했어. 파일 직접 열기와 HTTP 모두에서 읽히도록 스크립트 로딩을 고쳤고, 핀 등급 라벨과 뱃지 표현도 보정했어.</p>
+      <p class="dialogue"><b>사용자</b> 필요한 파일만 커밋해 줘. 푸시는 아직 하지 마. 방문 인증서 마크도 이상해.</p>
+      <p class="dialogue dialogue--assistant"><b>Codex</b> 인증서 마크의 원래 SVG를 유지하며 바깥 원 크기와 가운데 정렬을 고쳤어. 모바일·태블릿·데스크탑에서 확인하고 필요한 67개 파일만 <code>af5fdc3</code>으로 커밋했어.</p>
+      <p class="dialogue"><b>사용자</b> 푸시 전 전체 확인을 하고 기능 브랜치만 푸시해 줘. <code>main</code>은 건드리지 마.</p>
+      <p class="dialogue dialogue--assistant"><b>Codex</b> 커밋만 풀어 12개 너비, 화면 동작, 파일 직접 열기·오프라인·에셋·구문 검사를 확인했어. <code>feat/explore-my-activity</code>만 원격에 올렸고 <code>main</code>의 원격 해시는 동일했어.</p>
+      <p class="dialogue"><b>사용자</b> Compare &amp; pull request를 클릭해야 해? 받아올 것이 있으면 확인하고 팀 리뷰용 제목·본문을 써 줘.</p>
+      <p class="dialogue dialogue--assistant"><b>Codex</b> 푸시 자체에는 PR이 필요하지 않아. 원격 기능 브랜치는 동기화됐지만 최신 <code>main</code>에는 Next.js 앱이 추가되어 <code>package.json</code>이 충돌했어. 그래서 기능의 시각·동작을 먼저 검토할 Draft PR을 제안했어.</p>
+      <p class="dialogue"><b>사용자</b> 그 제목과 본문으로 Draft PR을 만들어 줘. 머지나 충돌 해결은 하지 마. 저작권과 Lighthouse 결과도 봐 줘.</p>
+      <p class="dialogue dialogue--assistant"><b>Codex</b> <a href="https://github.com/bluepaun/that-day-that-place/pull/2" target="_blank" rel="noopener noreferrer">Draft PR #2</a>를 <code>main ← feat/explore-my-activity</code>로 만들었어. Figma 파일 위치만으로 배포 권한을 확인할 수 없고, 캡처의 <code>file://</code> 주소는 Lighthouse의 HTTP 루트 파일 감사에서 오류를 낸다는 점을 설명했어.</p>
+    </section>
+
+    <section class="log-section">
+      <h2>에셋 출처와 Lighthouse 개선</h2>
+      <p class="dialogue"><b>사용자</b> 출처·라이선스 미확인 파일을 파일별로 정리하고, 로컬 서버에서 Lighthouse를 다시 측정해 실제 수정 항목만 알려줘.</p>
+      <p class="dialogue dialogue--assistant"><b>Codex</b> 로컬 에셋 54개를 검토했어. 피드 PNG 11개와 공용 스프라이트에는 생성 도구의 메타데이터 표식이 있지만 배포 권한까지 증명되지는 않았어. 실제 HTTP 감사에서는 숨겨진 탐색 이미지 요청, 과대한 PNG, 글꼴 렌더링 차단, 색 대비와 이미지 크기, 파비콘 404를 확인했어.</p>
+      <p class="dialogue"><b>사용자</b> 다섯 항목을 고치고 전후를 비교해 줘. 출처 확인이 남은 원본 이미지는 그대로 둬.</p>
+      <p class="dialogue dialogue--assistant"><b>Codex</b> 이미지 로딩을 화면별로 분리하고 원본을 보존한 채 WebP 사본을 만들었어. 모바일 성능은 현장체험담 67→82, 나의 활동 63→93, 데스크탑은 각각 73→98, 75→100이었어. 네 조건에서 접근성과 권장사항 100점을 확인했어.</p>
+      <p class="dialogue"><b>사용자</b> 내 캡처에는 아직 오류가 보여. 해결해 줘.</p>
+      <p class="dialogue dialogue--assistant"><b>Codex</b> 보고서 주소가 <code>file://</code>임을 확인했어. 로컬 HTTP 서버에서 두 화면의 SEO·에이전트형 브라우징 감사 100점을 확인했고, 해당 파일 검사 오류는 재현되지 않았어.</p>
+      <p class="dialogue"><b>사용자</b> HTTP에서 확인했어. 개선 파일만 커밋·푸시하고 PR은 Draft로 유지해 줘. PR 본문에도 개선 내용과 전후 점수, 원본 보존을 추가해 줘.</p>
+      <p class="dialogue dialogue--assistant"><b>Codex</b> 개선 코드 8개와 WebP 34개만 <code>628ffb0</code>으로 작업 브랜치에 푸시했어. PR #2 본문에 결과를 추가했고 Draft 상태와 동일한 대상 브랜치를 확인했어.</p>
+    </section>
+
+    <section class="log-section">
+      <h2>최신 Next.js 앱으로의 이식</h2>
+      <p class="dialogue"><b>사용자</b> 최신 main에 옮기려면 어떤 파일을 고치고 패키지 충돌을 어떻게 피할지 계획만 정리해 줘.</p>
+      <p class="dialogue dialogue--assistant"><b>Codex</b> 이미 있는 <code>app/explore/page.tsx</code>와 <code>app/my/page.tsx</code>에 레이아웃·동작을 옮기고 서버 조회, 회원 가드, 공통 디자인 시스템을 재사용하는 계획을 제안했어. 최신 <code>main</code>에서 새 브랜치를 시작하면 정적 프로토타입의 패키지 파일을 합칠 이유가 없어.</p>
+      <p class="dialogue"><b>사용자</b> 계획 확인했어. 최신 main에서 별도 디렉터리와 <code>feat/port-explore-my-next</code> 브랜치를 만들고 현장체험담부터 이식해 줘. <code>main</code>, 기존 작업, Draft PR #2는 그대로 두고 커밋·푸시는 기다려 줘. 작업물을 새 폴더에 정리하고 그 안에 작업 대화 기록도 만들어 줘.</p>
+      <p class="dialogue dialogue--assistant"><b>Codex</b> <code>b10a826</code>에서 별도 Git 작업 디렉터리를 만들었고, 그 옆 <code>작업기록/</code>에 이 문서를 정리했어. 이식 범위는 현장체험담 화면이고 나의 활동 후속 작업은 별도로 두었어.</p>
+      <p class="dialogue"><b>사용자</b> 어제 이어서 해.</p>
+      <p class="dialogue dialogue--assistant"><b>Codex</b> <code>feat/port-explore-my-next</code> 작업 트리에서 현장체험담을 <code>/explore</code>에 이식했어. 공개 D1 기록에 검색, 분류, 서울 지역, 날짜순 정렬과 페이지 이동을 연결했어. 테마 컬렉션은 분류로 연결하고, 장소 지도는 기존 <code>/map</code>을 열도록 했어. 새 화면은 main의 어두운 색상 토큰과 나침반 에셋을 사용해. 원본 시안의 미확인 이미지와 지도 개략도는 이식 범위에서 제외했어.</p>
+      <p class="dialogue dialogue--assistant"><b>Codex</b> Chrome으로 428·1024·1920px 기준 너비와 그 사이를 포함한 10곳을 확인했어. 긴 텍스트, 이미지 자리, 빈 피드와 검색 결과 없음, 필터 초기화, 정렬, 페이지 이동을 확인했어. Node 26에서 타입 검사와 Next.js 빌드를 통과했고, 전체 lint는 기존 지도 번들 경고 1,135개와 오류 0개였어. 확인에 사용한 샘플은 새 작업 트리의 로컬 D1에서 정리했어. 나의 활동 이식과 커밋·푸시는 후속 요청을 기다리고 있어.</p>
+      <p class="dialogue"><b>사용자</b> 현장체험담 확인했어. 같은 작업 폴더와 브랜치에서 나의 활동을 이식하고, 활동 탭과 방문 기록 필터·정렬을 연결해 줘.</p>
+      <p class="dialogue dialogue--assistant"><b>Codex</b> <code>/my</code>에 회원별 활동 프로필과 요약, 방문 지도와 목록, 뱃지, 인증서, 체험담, 통계와 타임라인을 이식했어. 활동 탭 다섯 개는 기존 시안처럼 해당 섹션으로 이동하고, 방문 목록은 카테고리, 서울 시간 기준 최근 30일·90일, 날짜순을 지원해. 인증서 마크는 모바일과 와이드 SVG 및 바깥 원의 크기를 기기별로 확인했어.</p>
+      <p class="dialogue dialogue--assistant"><b>Codex</b> 428·834·1440px와 중간 너비를 합한 열 곳에서 레이아웃을 확인했어. 임시 회원 계정으로 로그인 전, 빈 기록, 다른 회원의 기록이 섞이지 않는지 확인했고, lint·타입 검사·Next.js·OpenNext 빌드를 통과했어. 시안의 예시 누적 거리, 레벨, 인증번호는 실데이터가 없어 표시하지 않았어. 두 화면 이식은 같은 작업 브랜치에 있고, 커밋·푸시는 기다리고 있어.</p>
+    </section>
+
+    <section class="log-section">
+      <h2>서울 기록 보강과 팀 리뷰</h2>
+      <p class="dialogue"><b>사용자</b> 현장체험담 카드에 실제 장소와 사건을 넣고, 사진이 빠진 카드도 이용 조건을 확인해 채워 줘.</p>
+      <p class="dialogue dialogue--assistant"><b>Codex</b> 서울 기록 11건에 확인된 사실과 남은 의문을 구분해 썼어. 사진마다 저작자·원본·라이선스를 표시하고 검색, 분류, 지역 필터와 빈 상태를 확인했어.</p>
+      <p class="dialogue"><b>사용자</b> 두 화면 이식과 사진 작업을 검증하고 해당 기능 브랜치만 푸시해 줘. 팀 리뷰용 PR도 열어 줘.</p>
+      <p class="dialogue dialogue--assistant"><b>Codex</b> 이식은 <code>24c6d95</code>, 서울 기록과 사진은 <code>a69d571</code>로 정리했어. Chrome 반응형 확인과 lint·타입·Next.js·OpenNext 검사를 마쳤고, 두 커밋을 기능 브랜치에 올렸어.</p>
+      <p class="dialogue"><b>사용자</b> PR #3이 main과 충돌하는지 확인하고 리뷰 준비 상태로 바꿔 줘. 팀원에게 보낼 메시지도 써 줘.</p>
+      <p class="dialogue dialogue--assistant"><b>Codex</b> 당시 GitHub에서 충돌 없음으로 표시됐고 보고된 자동 검사는 0건이었어. PR #3을 Ready for review로 전환했고 카드 사진·출처, 검색·필터, 활동 탭과 방문 기록을 확인해 달라는 문구를 작성했어. <a href="https://github.com/bluepaun/that-day-that-place/pull/3" target="_blank" rel="noopener noreferrer">팀 리뷰 PR #3</a></p>
+    </section>
+    <section class="log-section">
+      <h2>포트폴리오 편입</h2>
+      <p class="dialogue"><b>사용자</b> 내 포트폴리오 코드를 확인하고, 사건 상세 디자인과 이후 작업을 옮겨 줘. UI/UX 디자인 카드와 웹사이트 카드를 따로 만들고 AI 활용 기록도 대화형으로 정리해 줘.</p>
+      <p class="dialogue dialogue--assistant"><b>Codex</b> 기존 팀 프로젝트 카드 형식에 맞춰 두 카드를 추가했어. 소개 페이지에는 사건 상세의 정보 구조와 운영 예시, 현장체험담과 나의 활동 목업을 순서대로 배치하고, 이 페이지에 확인 가능한 작업 대화를 정리했어.</p>
+    </section>
+  </main>
+  <footer class="wrap log-wrap page-footer">
+    <a href="./that-day-that-place.html">작업 소개 보기</a>
+    <a href="./index.html#projects">팀 프로젝트로 돌아가기</a>
+  </footer>
+</body>
+</html>

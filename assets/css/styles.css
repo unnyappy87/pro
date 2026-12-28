@@ -978,6 +978,61 @@ button.button {
   transform-origin: center;
 }
 
+.project-panel__image.project-panel__image--that-day {
+  height: auto;
+  aspect-ratio: 3 / 2;
+  align-self: center;
+  background: var(--color-bg-off-white);
+}
+
+.project-panel__image--that-day img {
+  object-fit: contain;
+}
+
+.project-panel__actions--that-day {
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.project-panel__actions--that-day .project-button {
+  width: auto;
+  padding-inline: 16px;
+}
+
+.project-panel__access {
+  margin: 0 0 24px;
+  font-size: 0.875rem;
+}
+
+.projects-section__featured {
+  margin-top: clamp(28px, 5vw, 64px);
+  scroll-margin-top: 100px;
+}
+
+.projects-section__jump {
+  display: inline-block;
+  margin-top: 12px;
+  color: var(--color-text-dark);
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+@media (min-width: 1101px) {
+  .project-panel--that-day {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1fr);
+    gap: clamp(24px, 4vw, 64px);
+    padding-inline: clamp(32px, 5vw, 80px);
+  }
+
+  .project-panel--that-day.project-panel--reverse {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+  }
+
+  .project-panel--that-day .project-panel__badges {
+    flex-wrap: wrap;
+  }
+}
+
 .project-panel__image--placeholder {
   display: flex;
   align-items: center;
@@ -1054,6 +1109,50 @@ button.button {
 
 .side-works-section__heading {
   margin-bottom: 64px;
+}
+
+.side-works__web-design {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+  align-items: start;
+  gap: clamp(18px, 3vw, 40px);
+  margin-top: clamp(28px, 5vw, 64px);
+  scroll-margin-top: 100px;
+}
+
+.side-work-design {
+  display: grid;
+  gap: 20px;
+  padding: clamp(16px, 3vw, 32px);
+  box-shadow: var(--shadow-project-panel);
+}
+
+.side-work-design h3 { margin: 0; }
+
+.side-work-design__banners {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  align-items: start;
+  gap: 12px;
+}
+
+.side-work-design img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.side-work-design__main {
+  display: grid;
+  gap: 10px;
+  color: var(--color-text-dark);
+}
+
+.side-work-design__main img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: top;
 }
 
 .side-works-section .project-panel {
@@ -1600,6 +1699,30 @@ button.button {
   border-radius: 12px;
   background: var(--color-bg-white);
   object-fit: contain;
+  will-change: transform;
+}
+
+.skill-card__lottie {
+  animation: skill-icon-float 3.6s ease-in-out infinite;
+}
+
+.skill-card:nth-child(2) .skill-card__lottie {
+  animation-delay: -1.2s;
+}
+
+.skill-card:nth-child(3) .skill-card__lottie {
+  animation-delay: -2.4s;
+}
+
+@keyframes skill-icon-float {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+
+  50% {
+    transform: translate3d(0, -14px, 0) rotate(-2deg);
+  }
 }
 
 .skill-card__badge {
@@ -1867,12 +1990,15 @@ button.button {
   overflow-x: auto;
   overflow-y: hidden;
   overscroll-behavior-inline: contain;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 20px;
   scrollbar-width: none;
 }
 
 .gallery-section__grid {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: flex-start;
   width: max-content;
   gap: 30px;
@@ -1881,7 +2007,10 @@ button.button {
 
 .gallery-section__grid figure {
   width: 300px;
+  min-width: 0;
   flex: 0 0 300px;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
 }
 
 .gallery-section__grid img {
@@ -1913,6 +2042,7 @@ button.button {
 
 .gallery-section__grid--drawings figcaption {
   display: block;
+  min-height: 22px;
 }
 
 .flip-modal {
@@ -2546,6 +2676,15 @@ body.is-frame-dimmed .gallery-section__grid figure:not(.is-flip-active) {
   .gallery-section__grid figure {
     width: min(340px, calc(100vw - 40px));
     flex: 0 0 min(340px, calc(100vw - 40px));
+    overflow: hidden;
+    scroll-snap-align: center;
+  }
+
+  .gallery-section__grid img {
+    height: auto;
+    aspect-ratio: 4 / 5;
+    background: var(--color-bg-white);
+    object-fit: contain;
   }
 
   .gallery-section__group-title {
@@ -2565,6 +2704,7 @@ body.is-frame-dimmed .gallery-section__grid figure:not(.is-flip-active) {
   .gallery-section__viewport {
     width: 100%;
     overflow-x: auto;
+    scroll-padding-inline: 20px;
     scrollbar-width: none;
   }
 
