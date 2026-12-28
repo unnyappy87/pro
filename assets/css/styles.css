@@ -1132,47 +1132,20 @@ button.button {
 }
 
 .side-works__web-design {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
-  align-items: start;
-  gap: clamp(18px, 3vw, 40px);
   margin-top: clamp(28px, 5vw, 64px);
   scroll-margin-top: 100px;
 }
 
-.side-work-design {
-  display: grid;
-  gap: 20px;
-  padding: clamp(16px, 3vw, 32px);
-  box-shadow: var(--shadow-project-panel);
-}
+@media (min-width: 1101px) {
+  .side-works__web-design .project-panel {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1fr);
+    gap: clamp(24px, 4vw, 64px);
+    padding-inline: clamp(32px, 5vw, 80px);
+  }
 
-.side-work-design h3 { margin: 0; }
-
-.side-work-design__banners {
-  display: grid;
-  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
-  align-items: start;
-  gap: 12px;
-}
-
-.side-work-design img {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 8px;
-}
-
-.side-work-design__main {
-  display: grid;
-  gap: 10px;
-  color: var(--color-text-dark);
-}
-
-.side-work-design__main img {
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
-  object-position: top;
+  .side-works__web-design .project-panel__badges {
+    flex-wrap: wrap;
+  }
 }
 
 .side-works-section .project-panel {
@@ -1215,6 +1188,14 @@ button.button {
   height: 100%;
   object-fit: contain;
 }
+
+.project-panel__image.project-slideshow .project-slideshow__slide--page-top img,
+.project-panel__image.project-slideshow .project-slideshow__slide--page-middle img {
+  object-fit: cover;
+}
+
+.project-slideshow__slide--page-top img { object-position: top; }
+.project-slideshow__slide--page-middle img { object-position: center 45%; }
 
 .project-slideshow__button {
   position: absolute;
