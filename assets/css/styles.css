@@ -851,7 +851,7 @@ button.button {
   cursor: default;
 }
 
-.projects-section [data-slideshow]:not(.is-slideshow-ready) .project-slideshow__track {
+:is(.projects-section, .side-works-section) [data-slideshow]:not(.is-slideshow-ready) .projects-section__viewport > .project-slideshow__track {
   display: grid;
   gap: 24px;
 }
@@ -1131,23 +1131,6 @@ button.button {
   margin-bottom: 64px;
 }
 
-.side-works__web-design {
-  margin-top: clamp(28px, 5vw, 64px);
-  scroll-margin-top: 100px;
-}
-
-@media (min-width: 1101px) {
-  .side-works__web-design .project-panel {
-    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1fr);
-    gap: clamp(24px, 4vw, 64px);
-    padding-inline: clamp(32px, 5vw, 80px);
-  }
-
-  .side-works__web-design .project-panel__badges {
-    flex-wrap: wrap;
-  }
-}
-
 .side-works-section .project-panel {
   cursor: default;
 }
@@ -1278,21 +1261,6 @@ button.button {
   width: 22px;
   border-radius: var(--radius-full);
   background: #fff;
-}
-
-.side-works-section__viewport {
-  width: 100%;
-  scroll-behavior: smooth;
-  scroll-snap-type: x mandatory;
-}
-
-.side-works-section__track .project-panel {
-  width: min(1180px, calc(100vw - 160px));
-  flex: 0 0 min(1180px, calc(100vw - 160px));
-  margin-top: 0;
-  scroll-snap-align: start;
-  backface-visibility: hidden;
-  transform: translateZ(0);
 }
 
 .personal-section__heading {
@@ -2559,21 +2527,6 @@ body.is-frame-dimmed .gallery-section__grid figure:not(.is-flip-active) {
     gap: 24px;
     margin-top: 28px;
     padding: 28px 16px;
-  }
-
-  .side-works-section__viewport {
-    overflow: visible;
-    scroll-snap-type: none;
-  }
-
-  .side-works-section__track {
-    display: block;
-    width: 100%;
-  }
-
-  .side-works-section__track .project-panel {
-    width: 100%;
-    flex: 0 0 auto;
   }
 
   .project-panel__copy h3 {

@@ -15,7 +15,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/fonts-archive/Paperlogy/Paperlogy.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
-    <link rel="stylesheet" href="./assets/css/styles.css?v=side-works-showcase">
+    <link rel="stylesheet" href="./assets/css/styles.css?v=side-works-card-slides">
   </head>
   <body>
     <a class="skip-link" href="#home">본문으로 이동</a>
@@ -373,15 +373,22 @@
       </section>
 
       <section class="side-works-section" id="side-works" aria-labelledby="side-works-title">
-        <div class="section-container">
+        <div class="section-container" data-slideshow data-manual-slideshow>
           <div class="section-heading side-works-section__heading">
             <h2 class="section-heading__title" id="side-works-title">Side Works</h2>
             <p class="section-heading__description">콘텐츠·모션과 웹 디자인 개인 작업입니다.</p>
-            <a class="projects-section__jump" href="#side-works-web-design">배너·메인페이지 작업 바로 보기 ↓</a>
+            <a class="projects-section__jump" href="#side-works-web-design" data-slide-target="side-work-banner">배너·메인페이지 작업 바로 보기 ↓</a>
           </div>
 
-          <div class="side-works-section__carousel">
-          <article class="project-panel section-card">
+          <div id="side-works-web-design">
+          <div class="projects-section__controls" data-slideshow-controls hidden>
+            <button class="projects-section__step" type="button" data-slide-prev aria-controls="side-work-card-slides" aria-label="이전 Side Works 작업">‹</button>
+            <span aria-live="polite">작업 <span data-slide-current>1</span> / <span data-slide-total>5</span></span>
+            <button class="projects-section__step" type="button" data-slide-next aria-controls="side-work-card-slides" aria-label="다음 Side Works 작업">›</button>
+          </div>
+          <div class="project-slideshow__viewport projects-section__viewport">
+          <div class="project-slideshow__track" id="side-work-card-slides">
+          <article class="project-panel section-card project-slideshow__slide">
             <div class="project-panel__copy">
               <div class="project-panel__badges">
                 <span class="badge badge--soft">Side Work 01</span>
@@ -417,7 +424,7 @@
             </figure>
           </article>
 
-          <article class="project-panel section-card project-panel--reverse">
+          <article class="project-panel section-card project-panel--reverse project-slideshow__slide">
             <figure class="project-panel__image">
               <img src="./assets/images/side-ai-musicvideo-cover.jpg" alt="AI 뮤직비디오 표지" loading="lazy" decoding="async">
             </figure>
@@ -440,7 +447,7 @@
             </div>
           </article>
 
-          <article class="project-panel section-card">
+          <article class="project-panel section-card project-slideshow__slide">
             <div class="project-panel__copy">
               <div class="project-panel__badges">
                 <span class="badge badge--soft">Side Work 03</span>
@@ -477,10 +484,7 @@
               </figcaption>
             </figure>
           </article>
-          </div>
-
-          <div class="side-works__web-design" id="side-works-web-design">
-            <article class="project-panel section-card" aria-labelledby="side-work-banner-title">
+            <article class="project-panel section-card project-slideshow__slide" id="side-work-banner" aria-labelledby="side-work-banner-title">
               <div class="project-panel__copy">
                 <div class="project-panel__badges">
                   <span class="badge badge--soft">Side Work 04</span>
@@ -514,7 +518,7 @@
               </figure>
             </article>
 
-            <article class="project-panel section-card" aria-labelledby="side-work-main-title">
+            <article class="project-panel section-card project-slideshow__slide" id="side-work-main" aria-labelledby="side-work-main-title">
               <div class="project-panel__copy">
                 <div class="project-panel__badges">
                   <span class="badge badge--soft">Side Work 05</span>
@@ -548,6 +552,8 @@
                 </figcaption>
               </figure>
             </article>
+          </div>
+          </div>
           </div>
         </div>
       </section>
@@ -709,6 +715,6 @@
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/Flip.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
     <script src="https://www.google.com/recaptcha/api.js" async defer></script>
-    <script src="./assets/js/main.js?v=team-project-slides"></script>
+    <script src="./assets/js/main.js?v=side-works-card-slides"></script>
   </body>
 </html>
